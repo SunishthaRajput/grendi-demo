@@ -84,7 +84,37 @@ fr:{
   reviews:'Avis clients', writeReview:'Votre note et votre avis', reviewPh:'Racontez votre expérience : qualité, taille, délai de livraison…', publishReview:'Publier l’avis', noReviews:'Pas encore d’avis.', yourReview:'Votre avis', reviewsN:'avis',
   parcels:'Colis', toReceive:'À recevoir', inStore:'En dépôt', handedOver:'Remis', clientCode:'Code de retrait du client', handBtn:'Remettre le colis', relayEarn:'Gains ce mois', relayHanded:'Colis remis au client.', newParcel:'Colis déposé chez vous :', expectedParcel:'Colis attendu :', aRelays:'Points relais', heldNow:'Colis en dépôt', homeFeeL:'Domicile', relayFeeL:'Point relais', shopEarnL:'Gain boutique', validWin:'Délai avant paiement automatique (heures)', toRelayL:'Au point relais', kpiAwait:'À valider par l’acheteur', yourGain:'Votre gain', perParcel:'par colis', perZone:'par quartier', riderGets:'Livreur', today:'Aujourd’hui',
   sellerFree:'Zéro commission, zéro frais de livraison : l’acheteur paie l’article et la livraison. Vous recevez 100 % du prix de vente.', sellerFeesL:'Commission et livraison', paidByBuyer:'payées par l’acheteur',
-  boost:'Booster', boostT:'Booster cet article', boostS:'Votre article passe en tête des résultats dans votre ville, avec le badge « Sponsorisé ». C’est optionnel : vendre sur Grendi reste gratuit.', day1:'1 jour', days:'jours', duration:'Durée', boostPay:'Payer le boost', sponsored:'Sponsorisé', boostedUntil:'Boosté jusqu’à', boostDone:'Boost activé jusqu’à', boostExtend:'Prolonger', boostRev:'Revenus des boosts', boostsL:'Boosts achetés par les vendeurs', boostPrice:'Prix du boost (FCFA)', boostCta:'Vendez plus vite : boostez un article pour qu’il s’affiche en premier.', sellerFreeA:'Grendi ne prend rien sur les ventes : le vendeur reçoit 100 % du prix et l’acheteur paie seulement l’article et la livraison. Grendi gagne uniquement les boosts, payés par les vendeurs qui le souhaitent.'
+  boost:'Booster', boostT:'Booster cet article', boostS:'Votre article passe en tête des résultats dans votre ville, avec le badge « Sponsorisé ». C’est optionnel : vendre sur Grendi reste gratuit.', day1:'1 jour', days:'jours', duration:'Durée', boostPay:'Payer le boost', sponsored:'Sponsorisé', boostedUntil:'Boosté jusqu’à', boostDone:'Boost activé jusqu’à', boostExtend:'Prolonger', boostRev:'Revenus des boosts', boostsL:'Boosts achetés par les vendeurs', boostPrice:'Prix du boost (FCFA)', boostCta:'Vendez plus vite : boostez un article pour qu’il s’affiche en premier.', sellerFreeA:'Grendi ne prend rien sur les ventes : le vendeur reçoit 100 % du prix et l’acheteur paie seulement l’article et la livraison. Grendi gagne uniquement les boosts, payés par les vendeurs qui le souhaitent.',
+  // ---- scope of 11 Dec 2026 (these keys override the older ones above) ----
+  sellerHero:'Vendez vos vêtements dans tout le Cameroun.',
+  bannerT:'Payez dans l’app, Grendi protège votre argent', bannerS:'Votre paiement reste bloqué jusqu’à la remise du colis avec votre code. Pas de paiement à la livraison.',
+  zoneNote:'Votre ville d’abord. Les articles des autres villes de la zone A sont marqués « Interville » : livrés par Klando jusqu’à un point relais (48 à 72 h).',
+  intercity:'Interville', interT:'Livraison interville par Klando', interS:'Vendu à {c}. Livré par Klando jusqu’à un point relais de votre ville, 48 à 72 h après la confirmation du vendeur. Poids estimé : {kg} kg (calculé selon le type d’article).',
+  basket:'Panier', addBasket:'Ajouter au panier', addedBasket:'Ajouté au panier', basketEmpty:'Votre panier est vide.', oneSeller:'Un seul vendeur par panier.', swapT:'Panier d’un autre vendeur', swapS:'Votre panier contient des articles de {s}. Un panier ne peut contenir qu’un seul vendeur. Le vider et ajouter cet article ?', swapYes:'Vider et ajouter', keepBasket:'Garder mon panier', toCheckout:'Passer au paiement', remove:'Retirer', subtotal:'Sous total', buyNow:'Acheter', itemsN:'articles',
+  protect:'Protection Grendi', protectS:'Remboursée si la commande est annulée ou non livrée.', noCod:'Pas de paiement à la livraison : tout se paie dans l’app, par MTN MoMo ou Orange Money.',
+  urgentT:'Urgent : livré en 3 h', urgentS:'Supplément {u}. Ne passe pas par l’attente de regroupement.', urgentL:'Urgent', expressNA:'Express (6 h) seulement entre deux villes à moins de 80 km.',
+  kmFee:'{k} km × {r} par km, minimum {m}', dueBy:'Livraison prévue avant', homeDelS:'Le livreur vous appelle et vous remet le colis contre votre code. Il prend une photo à la remise.',
+  browseFree:'Parcourez sans compte. Connectez vous seulement pour acheter.', signInBuy:'Se connecter',
+  sellerFree:'Grendi prend 5 % du prix de l’article, rien sur la livraison. L’acheteur paie la livraison et la Protection Grendi.', commissionL:'Commission Grendi (5 %)',
+  sellerFreeA:'Revenus de Grendi : 5 % de commission sur le prix de l’article, 600 FCFA de Protection Grendi par commande (payés par l’acheteur), les boosts, et la différence sur les trajets regroupés. Le livreur garde 100 % des frais de livraison. Le point relais reçoit 200 FCFA après le retrait.',
+  boostS:'Votre article passe en tête des résultats, avec le badge « Sponsorisé ». C’est optionnel.',
+  relayPaid:'Frais point relais : {b} par colis, versés au commerçant après votre retrait.', relayFormula:'Votre gain : {b} par colis, versés sur MoMo dès que le client retire son colis avec son code. Un colis non retiré est gardé {d} jours puis renvoyé au vendeur.', relayFeeHow:'Forfait', relayAtShopPaid:'Le commerçant vous donne le code 3 quand il reçoit le colis. Vous êtes payé dès la saisie du code.',
+  handT:'Remise du colis', handDoor:'Je le remets au livreur à ma porte', handDoorS:'Si le livreur peut accéder à votre boutique. Il vous montre le code d’enlèvement.', handMarket:'Mon commissionnaire le dépose au point relais du marché', handMarketS:'Pour les boutiques où les véhicules n’entrent pas. Le point relais confirme avec le code 1.', marketDone:'Déposé au point relais du marché', marketCode:'Code 1 confirmé par', goMarket:'Allez au point relais du marché', marketWait:'Le livreur récupère le colis au point relais du marché.',
+  dropCode:'Code 3 donné par le commerçant', dropCodeShop:'Code 3 à donner au livreur au dépôt', riderCollect:'Colis à remettre aux livreurs', riderCode:'Code du livreur (code 2)', releaseBtn:'Remettre au livreur', fromSeller:'Déposé par le vendeur',
+  photoBtn:'Photographier le colis remis', photoDone:'Photo prise', photoNeed:'Photo obligatoire avant de confirmer.',
+  failBtn:'Client injoignable', failT:'Client injoignable', failS:'Après 3 appels et 10 minutes d’attente, prenez une photo : le colis part au point relais le plus proche. Grendi paie ce second trajet.', failGo:'Photo prise · aller au point relais', rerouted:'Client injoignable : colis redirigé vers',
+  vehicle:'Véhicule', moto:'Moto', car:'Voiture', taxi:'Taxi', klando:'Klando', interJobs:'course(s) interville : choisissez Klando pour les voir.', allSee:'Tous les livreurs voient toutes les courses. Le premier qui accepte l’obtient.', klandoTrip:'Trajet Klando',
+  dropOffs:'Dépôts', collections:'Retraits', keptUntil:'Gardé jusqu’au', sim5:'Simuler 5 jours sans retrait', returnedS:'Non retiré après 5 jours : renvoyé au vendeur. L’acheteur est remboursé du prix de l’article, moins les frais de livraison.', st_returned:'Non retiré · renvoyé au vendeur', openDays:'Lun. à sam.',
+  privateSeller:'Vendeur particulier',
+  wishlist:'Mes favoris', wishEmpty:'Touchez le cœur d’un article pour le suivre. Vous êtes prévenu si le prix baisse.', priceDrop:'Baisse de prix', shareWa:'WhatsApp', referral:'Parrainage', referralS:'Partagez votre code : vous et votre ami recevez {r} de crédit après sa première commande. Pas de codes promo.', support:'Support : chat dans l’app ou WhatsApp',
+  returnsNote:'Retours sous 48 h : article erroné, abîmé ou non conforme. Le retour est payé par le vendeur s’il est en faute, sinon par l’acheteur.',
+  aMerge:'Regroupement', mergeS:'Les colis vers le même point relais attendent jusqu’à {h} h pour partir ensemble. Urgent et Express ne sont jamais gelés. Chaque acheteur paie sa livraison, le livreur est payé une seule fois, Grendi garde la différence.', freezeLeft:'Départ automatique', forceUnf:'Forcer le départ', merged:'Regroupés · prêts', mergeGain:'Gain Grendi sur ce regroupement', noMerge:'Aucun colis en attente.', autoGroup:'Groupe automatique',
+  kCommission:'Commissions (5 %)', kProtect:'Protection Grendi', kLate:'Livraisons en retard', kRiders:'Livreurs actifs', kUsers:'Utilisateurs inscrits', kGrendi:'Revenus Grendi', exportX:'Export mensuel (Excel)', exported:'Fichier exporté :',
+  team:'Équipe Grendi Ops (5)', fullAccess:'Accès complet', limited:'Accès limité', limitedS:'Replanifier les courses, vérifier les profils, régler les litiges',
+  setCommission:'Commission vendeur (%)', setProtect:'Protection Grendi par commande (FCFA)', setPerKm:'Livraison en ville, par km (FCFA)', setMin:'Livraison minimum (FCFA)', setUrgent:'Supplément Urgent / Express (FCFA)', setInter1:'Interville, moins de 10 kg (FCFA)', setInter2:'Interville, 10 kg et plus (FCFA)', setRelay:'Frais point relais par colis (FCFA)', setKeep:'Jours de garde au point relais', setFreeze:'Attente max. de regroupement (heures)', setRef:'Crédit parrainage (FCFA)', feeRules:'Tarifs',
+  toGrendi:'Grendi', protectCol:'Protection',
+  g1:'Parcourir sans compte, remplir le panier (un seul vendeur), payer par MoMo : article + livraison + Protection', g2:'Confirmer, puis remettre à la porte ou au point relais du marché', g4:'Saisir le code d’enlèvement du livreur', g5:'Livrer : code du client et photo à domicile, ou code 3 au point relais', g6:'Remettre le colis contre le code de retrait', g8:'Voir commissions, Protection, regroupement, export et réglages',
+  lg1:'Le vendeur reçoit le prix moins 5 % quand l’acheteur valide, ou 48 h après la livraison', lg3:'Les durées sont simulées pour refléter une vraie journée'
 },
 en:{
   frozenSt:'Frozen', awaitingS:'To validate',
@@ -159,14 +189,44 @@ en:{
   reviews:'Customer reviews', writeReview:'Your rating and review', reviewPh:'Tell others about it: quality, fit, delivery time…', publishReview:'Post review', noReviews:'No reviews yet.', yourReview:'Your review', reviewsN:'reviews',
   parcels:'Parcels', toReceive:'Coming in', inStore:'In the shop', handedOver:'Handed over', clientCode:'Buyer’s pickup code', handBtn:'Hand over parcel', relayEarn:'Earned this month', relayHanded:'Parcel handed to the buyer.', newParcel:'Parcel dropped at your shop:', expectedParcel:'Parcel on its way:', aRelays:'Pickup shops', heldNow:'Parcels held', homeFeeL:'Home', relayFeeL:'Pickup shop', shopEarnL:'Shop earns', validWin:'Time before automatic payout (hours)', toRelayL:'To pickup shop', kpiAwait:'Waiting for buyer validation', yourGain:'You earn', perParcel:'per parcel', perZone:'by neighbourhood', riderGets:'Rider', today:'Today',
   sellerFree:'Zero commission, zero delivery fee: the buyer pays for the item and the delivery. You receive 100% of the sale price.', sellerFeesL:'Commission and delivery', paidByBuyer:'paid by the buyer',
-  boost:'Boost', boostT:'Boost this listing', boostS:'Your listing goes to the top of results in your city, with a “Sponsored” badge. It’s optional: selling on Grendi stays free.', day1:'1 day', days:'days', duration:'Duration', boostPay:'Pay for boost', sponsored:'Sponsored', boostedUntil:'Boosted until', boostDone:'Boost active until', boostExtend:'Extend', boostRev:'Boost revenue', boostsL:'Boosts bought by sellers', boostPrice:'Boost price (FCFA)', boostCta:'Sell faster: boost a listing so it shows first.', sellerFreeA:'Grendi takes nothing on a sale: the seller receives 100% of the price and the buyer pays only for the item and the delivery. Grendi earns only from boosts, paid by sellers who choose them.'
+  boost:'Boost', boostT:'Boost this listing', boostS:'Your listing goes to the top of results in your city, with a “Sponsored” badge. It’s optional: selling on Grendi stays free.', day1:'1 day', days:'days', duration:'Duration', boostPay:'Pay for boost', sponsored:'Sponsored', boostedUntil:'Boosted until', boostDone:'Boost active until', boostExtend:'Extend', boostRev:'Boost revenue', boostsL:'Boosts bought by sellers', boostPrice:'Boost price (FCFA)', boostCta:'Sell faster: boost a listing so it shows first.', sellerFreeA:'Grendi takes nothing on a sale: the seller receives 100% of the price and the buyer pays only for the item and the delivery. Grendi earns only from boosts, paid by sellers who choose them.',
+  // ---- scope of 11 Dec 2026 (these keys override the older ones above) ----
+  sellerHero:'Sell your clothes across Cameroon.',
+  bannerT:'Pay in the app, Grendi protects your money', bannerS:'Your payment stays locked until the parcel is handed over with your code. No cash on delivery.',
+  zoneNote:'Your city first. Items from other Zone A cities are marked “Intercity”: Klando delivers them to a pickup shop (48 to 72 h).',
+  intercity:'Intercity', interT:'Intercity delivery by Klando', interS:'Sold in {c}. Klando delivers it to a pickup shop in your city, 48 to 72 h after the seller confirms. Estimated weight: {kg} kg (worked out from the item type).',
+  basket:'Basket', addBasket:'Add to basket', addedBasket:'Added to basket', basketEmpty:'Your basket is empty.', oneSeller:'One seller per basket.', swapT:'Basket from another seller', swapS:'Your basket has items from {s}. A basket can only hold one seller. Empty it and add this item?', swapYes:'Empty and add', keepBasket:'Keep my basket', toCheckout:'Go to checkout', remove:'Remove', subtotal:'Subtotal', buyNow:'Buy', itemsN:'items',
+  protect:'Grendi Protection', protectS:'Refunded if the order is cancelled or not delivered.', noCod:'No cash on delivery: everything is paid in the app, by MTN MoMo or Orange Money.',
+  urgentT:'Urgent: delivered in 3 h', urgentS:'Extra {u}. Skips the merging wait.', urgentL:'Urgent', expressNA:'Express (6 h) only between two cities less than 80 km apart.',
+  kmFee:'{k} km × {r} per km, minimum {m}', dueBy:'Expected by', homeDelS:'The rider calls you and hands over the parcel against your code. They take a photo at hand-over.',
+  browseFree:'Browse without an account. Sign in only to buy.', signInBuy:'Sign in',
+  sellerFree:'Grendi takes 5% of the item price, nothing on delivery. The buyer pays the delivery and the Grendi Protection fee.', commissionL:'Grendi commission (5%)',
+  sellerFreeA:'Grendi’s income: 5% commission on the item price, a 600 FCFA Grendi Protection fee per order (paid by the buyer), boosts, and the difference on merged trips. The rider keeps 100% of the delivery fee. The pickup shop gets 200 FCFA after collection.',
+  boostS:'Your listing goes to the top of results, with a “Sponsored” badge. It’s optional.',
+  relayPaid:'Pickup shop fee: {b} per parcel, paid to the shopkeeper after you collect.', relayFormula:'You earn {b} per parcel, paid to MoMo as soon as the buyer collects with their code. Uncollected parcels are kept {d} days, then returned to the seller.', relayFeeHow:'Flat fee', relayAtShopPaid:'The shopkeeper gives you code 3 when they receive the parcel. You’re paid as soon as you enter it.',
+  handT:'Hand-over', handDoor:'I hand it to the rider at my door', handDoorS:'If the rider can reach your shop. They show you the pickup code.', handMarket:'My errand worker drops it at the market pickup shop', handMarketS:'For shops vehicles can’t reach. The pickup shop confirms with code 1.', marketDone:'Dropped at the market pickup shop', marketCode:'Code 1 confirmed by', goMarket:'Go to the market pickup shop', marketWait:'The rider collects the parcel at the market pickup shop.',
+  dropCode:'Code 3 from the shopkeeper', dropCodeShop:'Code 3 to give the rider at drop-off', riderCollect:'Parcels to hand to riders', riderCode:'Rider’s code (code 2)', releaseBtn:'Hand to rider', fromSeller:'Dropped by the seller',
+  photoBtn:'Photograph the parcel handed over', photoDone:'Photo taken', photoNeed:'A photo is required before confirming.',
+  failBtn:'Buyer unreachable', failT:'Buyer unreachable', failS:'After 3 calls and a 10 minute wait, take a photo: the parcel goes to the nearest pickup shop. Grendi pays for this second trip.', failGo:'Photo taken · go to pickup shop', rerouted:'Buyer unreachable: parcel rerouted to',
+  vehicle:'Vehicle', moto:'Moto', car:'Car', taxi:'Taxi', klando:'Klando', interJobs:'intercity job(s): choose Klando to see them.', allSee:'Every rider sees every job. The first to accept gets it.', klandoTrip:'Klando trip',
+  dropOffs:'Drop-offs', collections:'Collections', keptUntil:'Kept until', sim5:'Simulate 5 days uncollected', returnedS:'Not collected after 5 days: returned to the seller. The buyer gets the item price back, minus delivery fees.', st_returned:'Uncollected · returned to seller', openDays:'Mon to Sat',
+  privateSeller:'Private seller',
+  wishlist:'My wishlist', wishEmpty:'Tap the heart on an item to follow it. You’ll be told if the price drops.', priceDrop:'Price drop', shareWa:'WhatsApp', referral:'Referral', referralS:'Share your code: you and your friend each get {r} credit after their first order. No promo codes.', support:'Support: in-app chat or WhatsApp',
+  returnsNote:'Returns within 48 h: wrong, damaged or not as described. The seller pays the return if at fault, otherwise the buyer does.',
+  aMerge:'Merging', mergeS:'Parcels going to the same pickup shop wait up to {h} h to travel together. Urgent and Express are never held. Each buyer pays their own delivery, the rider is paid once, Grendi keeps the difference.', freezeLeft:'Auto release', forceUnf:'Force unfreeze', merged:'Merged · ready', mergeGain:'Grendi’s gain on this merge', noMerge:'No parcels waiting.', autoGroup:'Automatic group',
+  kCommission:'Commission (5%)', kProtect:'Grendi Protection', kLate:'Late deliveries', kRiders:'Active riders', kUsers:'Registered users', kGrendi:'Grendi revenue', exportX:'Monthly export (Excel)', exported:'File exported:',
+  team:'Grendi Ops team (5)', fullAccess:'Full access', limited:'Limited access', limitedS:'Reschedule rides, review profiles, settle disputes',
+  setCommission:'Seller commission (%)', setProtect:'Grendi Protection per order (FCFA)', setPerKm:'City delivery per km (FCFA)', setMin:'Minimum delivery (FCFA)', setUrgent:'Urgent / Express extra (FCFA)', setInter1:'Intercity under 10 kg (FCFA)', setInter2:'Intercity 10 kg and over (FCFA)', setRelay:'Pickup shop fee per parcel (FCFA)', setKeep:'Days kept at pickup shop', setFreeze:'Max merging wait (hours)', setRef:'Referral credit (FCFA)', feeRules:'Prices',
+  toGrendi:'Grendi', protectCol:'Protection',
+  g1:'Browse without an account, fill the basket (one seller), pay by MoMo: item + delivery + Protection', g2:'Confirm, then hand over at the door or at the market pickup shop', g4:'Enter the rider’s pickup code', g5:'Deliver: buyer’s code and a photo at home, or code 3 at the pickup shop', g6:'Hand over the parcel against the pickup code', g8:'See commission, Protection, merging, export and settings',
+  lg1:'The seller gets the price minus 5% when the buyer validates, or 48 h after delivery', lg3:'Durations are simulated to match a real day'
 }};
 
 /* ================= data ================= */
 const U = id => q => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${q}&q=70`;
 const SELLERS = {
   s1:{id:'s1', name:'Friperie Ngono', type:'individual', zone:'Akwa', phone:'6 99 41 22 07', rating:4.8, sales:312, since:'2025', color:'#B86A00', owner:'Marie Ngono'},
-  s2:{id:'s2', name:'Couture Belle Wax', type:'individual', zone:'Bonapriso', phone:'6 77 90 15 33', rating:4.9, sales:128, since:'2026', color:'#6A45C9', owner:'Brenda Eyenga'},
+  s2:{id:'s2', name:'Couture Belle Wax', type:'individual', zone:'Bonapriso', phone:'6 77 90 15 33', rating:4.9, sales:128, since:'2026', color:'#6A45C9', owner:'Brenda Eyenga', home:true},
   s3:{id:'s3', name:'Grossiste Bonabéri', type:'wholesaler', zone:'Bonabéri', phone:'6 55 08 71 49', rating:4.7, sales:86, since:'2025', color:'#2D5BD0', owner:'Alain Fotso'},
   s4:{id:'s4', name:'Bastos Fashion House', type:'individual', zone:'Bastos', phone:'6 98 23 40 11', rating:4.6, sales:57, since:'2026', color:'#C2362B', owner:'Sandrine Abega'}
 };
@@ -209,19 +269,19 @@ const PRODUCTS = [
   name:{fr:'Veste en jean clair avec badges', en:'Light denim jacket with patches'}, desc:{fr:'Friperie customisée, badges cousus à la main.', en:'Customised thrift, hand-sewn patches.'}},
  {id:'p10', sid:'s3', cat:'men', kind:'new', img:'1581655353564-df123a1eb820', price:2500, sizes:['M','L','XL','XXL'], cond:'new', neg:false,
   name:{fr:'T-shirt blanc 100 % coton', en:'White 100% cotton T-shirt'}, desc:{fr:'Vendu à l’unité ou en lot (voir le lot de 20).', en:'Sold singly or as a lot (see the lot of 20).'}},
- {id:'p11', sid:'s3', cat:'men', kind:'wholesale', img:'1562157873-818bc0726f68', price:30000, sizes:['Mix'], cond:'new', neg:true, lot:20,
+ {id:'p11', kg:4, sid:'s3', cat:'men', kind:'wholesale', img:'1562157873-818bc0726f68', price:30000, sizes:['Mix'], cond:'new', neg:true, lot:20,
   name:{fr:'Lot de 20 t-shirts couleurs assorties', en:'Lot of 20 assorted colour T-shirts'}, desc:{fr:'Pour revendeurs : tailles M à XL mélangées. Prix dégressif dès 3 lots.', en:'For resellers: mixed sizes M to XL. Volume discount from 3 lots.'}},
- {id:'p12', sid:'s1', cat:'men', kind:'thrift', img:'1525966222134-fcfa99b8ae77', price:6000, sizes:['42','43'], cond:'b', neg:true,
+ {id:'p12', kg:2, sid:'s1', cat:'men', kind:'thrift', img:'1525966222134-fcfa99b8ae77', price:6000, sizes:['42','43'], cond:'b', neg:true,
   name:{fr:'Baskets en toile bordeaux', en:'Burgundy canvas sneakers'}, desc:{fr:'Lavées, semelle en bon état.', en:'Washed, sole in good condition.'}},
- {id:'p13', sid:'s1', cat:'women', kind:'thrift', img:'1595950653106-6c9ebd614d3a', price:8000, sizes:['38','39'], cond:'a', neg:true,
+ {id:'p13', kg:2, sid:'s1', cat:'women', kind:'thrift', img:'1595950653106-6c9ebd614d3a', price:8000, sizes:['38','39'], cond:'a', neg:true,
   name:{fr:'Baskets pastel', en:'Pastel sneakers'}, desc:{fr:'Quasi neuves, portées 3 fois.', en:'Almost new, worn 3 times.'}},
  {id:'p14', sid:'s1', cat:'kids', kind:'thrift', img:'1759313560255-0458c8f4e615', price:3500, sizes:['4-6 ans'], cond:'a', neg:true,
   name:{fr:'Robe bleue fillette', en:'Girl’s blue dress'}, desc:{fr:'Pour 4 à 6 ans, très bon état.', en:'For ages 4 to 6, very good condition.'}},
  {id:'p15', sid:'s1', cat:'kids', kind:'thrift', img:'1519238263530-99bdd11df2ea', price:4000, sizes:['6-8 ans'], cond:'a', neg:true,
   name:{fr:'Tenue garçon décontractée', en:'Boy’s casual outfit'}, desc:{fr:'Haut et pantalon, 6 à 8 ans.', en:'Top and trousers, ages 6 to 8.'}},
- {id:'p16', sid:'s3', cat:'kids', kind:'wholesale', img:'1766918780914-5df4a5a98c44', price:25000, sizes:['0-24 mois'], cond:'a', neg:true, lot:25,
+ {id:'p16', kg:3, sid:'s3', cat:'kids', kind:'wholesale', img:'1766918780914-5df4a5a98c44', price:25000, sizes:['0-24 mois'], cond:'a', neg:true, lot:25,
   name:{fr:'Lot de 25 vêtements bébé', en:'Lot of 25 baby clothes'}, desc:{fr:'Friperie bébé triée, 0 à 24 mois.', en:'Sorted baby thrift, 0 to 24 months.'}},
- {id:'p17', sid:'s3', cat:'women', kind:'wholesale', img:'1604072374690-0e7d7bddd54e', price:95000, sizes:['45 kg'], cond:'b', neg:true, lot:1,
+ {id:'p17', kg:45, sid:'s3', cat:'women', kind:'wholesale', img:'1604072374690-0e7d7bddd54e', price:95000, sizes:['45 kg'], cond:'b', neg:true, lot:1,
   name:{fr:'Balle de friperie mixte 45 kg', en:'Mixed thrift bale, 45 kg'}, desc:{fr:'Balle importée d’Europe, jeans et chemises. Livraison en tricycle.', en:'Bale imported from Europe, jeans and shirts. Tricycle delivery.'}},
  {id:'p18', sid:'s1', cat:'women', kind:'thrift', img:'1540221652346-e5dd6b50f3e7', price:3000, sizes:['S','M','L'], cond:'b', neg:true,
   name:{fr:'Hauts friperie, au choix', en:'Thrift tops, your pick'}, desc:{fr:'Choisissez votre couleur dans le chat.', en:'Pick your colour in the chat.'}},
@@ -236,11 +296,11 @@ const PRODUCTS = [
 ];
 const SELL_PHOTOS = ['1540221652346-e5dd6b50f3e7','1582719188393-bb71ca45dbb9','1470309864661-68328b2cd0a5','1622290291468-a28f7a7dc6a8','1564584217132-2271feaeb3c5','1543076447-215ad9ba6923','1560506840-ec148e82a604','1604072374690-0e7d7bddd54e'];
 
-const RANK = {placed:1, confirmed:2, ready:3, assigned:4, picked:5, atshop:6, delivered:7, completed:8, disputed:8, cancelled:0, refused:0, refunded:0};
+const RANK = {placed:1, confirmed:2, ready:3, assigned:4, picked:5, atshop:6, delivered:7, completed:8, disputed:8, cancelled:0, refused:0, refunded:0, returned:0};
 const STEP_MIN = {confirmed:18, ready:24, assigned:4, picked:16, delivered:31, atshop:26, collect:95, completed:12};
 
 /* ================= state ================= */
-const KEY = 'grendi-demo-v7';
+const KEY = 'grendi-demo-v8';
 const BOOST_DAYS = [1, 3, 7];
 const SEED_BOOSTS = [{pid:'p2', days:3, t:9*60+5-300}, {pid:'p8', days:1, t:9*60+5-120}, {pid:'p19', days:7, t:9*60+5-2000}];
 const START = 9*60 + 5; // Monday 09:05
@@ -275,18 +335,21 @@ function seed(){
       mkSeed('GR-1037','p9','Paul E.','Makepe',4000,1000,'om','completed',START-230),
       mkSeed('GR-1038','p10','Serge M.','Logbaba',2500,1200,'om','completed',START-190),
       mkSeed('GR-1039','p4','Nadège K.','Akwa',5000,700,'momo','completed',START-150),
-      mkSeed('GR-1040','p6','Linda B.','Bonamoussadi',9000,1000,'momo','completed',START-95)
+      mkSeed('GR-1040','p6','Linda B.','Bonamoussadi',9000,1000,'momo','completed',START-95),
+      // two parcels for the same pickup shop, held for merging (see admin > Merging)
+      Object.assign(mkSeed('GR-1033','p18','Clarisse T.','Bonamoussadi',3000,450,'momo','confirmed',START-600), {mode:'relay', relay:'r1', relayFee:200, frozenUntil:START-600+38*60}),
+      Object.assign(mkSeed('GR-1034','p15','Estelle N.','Bonamoussadi',4000,450,'om','confirmed',START-420), {mode:'relay', relay:'r1', relayFee:200, frozenUntil:START-420+38*60})
     ],
+    basket:{sid:null, items:[]},
     seq:1041,
     apps:[
-      {id:'a1', type:'seller', name:'Boutique Yaba Kids', owner:'Yaba Ndzié', zone:'Makepe', docs:['CNI recto','CNI verso','Selfie'], status:'pending', t:START-35},
-      {id:'a2', type:'rider', name:'Eric Nana', owner:'Eric Nana', zone:'Deïdo', docs:['CNI','Permis A','Photo moto'], status:'pending', t:START-20}
+      {id:'a1', type:'seller', name:'Boutique Yaba Kids', owner:'Yaba Ndzié', zone:'Makepe', docs:['CNI','Téléphone vérifié','Photo de la boutique'], status:'pending', t:START-35},
+      {id:'a2', type:'rider', name:'Eric Nana', owner:'Eric Nana', zone:'Deïdo', docs:['CNI','Permis','Photo du véhicule','Plaque LT 219 CE'], status:'pending', t:START-20},
+      {id:'a3', type:'rider', name:'Samuel Biya (Klando)', owner:'Samuel Biya', zone:'Mvog-Mbi', docs:['CNI','Permis B','Photo du véhicule','Plaque CE 774 AF'], status:'pending', t:START-12}
     ],
     disputes:[{id:'d1', oid:'GR-1036', reason:'rNot', claim:{fr:'« La robe a une déchirure sous le bras, pas mentionnée dans l’annonce. »', en:'“The dress has a tear under the arm that wasn’t in the listing.”'}, status:'open'}],
-    settings:{boost1:500, boost3:1200, boost7:2500, confirmH:12, validH:48, relayBase:200, relayPct:2,
-      fees:{Akwa:700, Bonapriso:800, 'Deïdo':800, Bonamoussadi:1000, Makepe:1000, 'Bonabéri':1500, Logbaba:1200, Ndokotti:1000, Bastos:900, 'Etoa-Meki':900, Mokolo:800, 'Centre-ville':700, Essos:900, 'Mvog-Mbi':800, 'Biyem-Assi':1200, Ngousso:1100},
-      sfees:{Akwa:400, Bonapriso:500, 'Deïdo':500, Bonamoussadi:500, Makepe:600, 'Bonabéri':1000, Logbaba:800, Ndokotti:600, Bastos:550, 'Etoa-Meki':550, Mokolo:500, 'Centre-ville':400, Essos:550, 'Mvog-Mbi':500, 'Biyem-Assi':800, Ngousso:700}},
-    rider:{online:true, earnedToday:4300, trips:5, noData:false, city:'Douala'},
+    settings:{boost1:500, boost3:1200, boost7:2500, confirmH:12, validH:48, commissionPct:5, protect:600, perKm:50, minFee:300, urgent:500, inter1:1000, inter2:2000, relayFee:200, keepDays:5, freezeH:38, referral:500},
+    rider:{online:true, earnedToday:4300, trips:5, noData:false, city:'Douala', vehicle:'moto'},
     dataSaver:false, notes:{buyer:0, seller:0, rider:0, relay:0, admin:0}, rated:{}, likes:{}, adminSeen:false
   };
 }
@@ -294,7 +357,7 @@ function mkSeed(id,pid,buyer,zone,price,fee,pay,status,t){
   const p = PRODUCTS.find(x=>x.id===pid);
   const ev=[{s:'placed',t}];
   if(status==='completed'||status==='disputed'){let tt=t;['confirmed','ready','assigned','picked','delivered',status].forEach(s=>{tt+=STEP_MIN[s]||15;ev.push({s,t:tt});});}
-  return {id, pid, sid:p.sid, buyer, zone, landmark:'', size:p.sizes[0], price, fee, riderFee:fee, relayFee:0, mode:'home', pay, status, events:ev, pickup:'0000', code:'0000', demo:false, rider:RIDER.name};
+  return {id, pid, sid:p.sid, items:[{pid, size:p.sizes[0], price}], buyer, zone, landmark:'', size:p.sizes[0], price, fee, riderFee:fee, relayFee:0, protect:600, commission:Math.round(price*0.05), mode:'home', pay, status, events:ev, pickup:'0000', code:'0000', shopCode:'0000', dropCode:'0000', demo:false, rider:RIDER.name};
 }
 let S;
 try{ S = JSON.parse(localStorage.getItem(KEY)) || seed(); }catch(e){ S = seed(); }
@@ -319,16 +382,29 @@ const O = id => S.orders.find(o=>o.id===id);
 const img = (id, w=640) => U(id)(S.dataSaver ? Math.round(w/2.6) : w);
 const code4 = () => String(1000 + Math.floor(Math.random()*9000));
 const advance = m => { S.clock += m; };
-const fee = zone => S.settings.fees[zone] ?? 1000;
-const shopFee = price => Math.round((S.settings.relayBase ?? 200) + price*(S.settings.relayPct ?? 2)/100);
-const rt = k => t(k).replace('{b}', fcfa(S.settings.relayBase ?? 200)).replace('{p}', String(S.settings.relayPct ?? 2).replace('.', S.lang==='fr'?',':'.')).replace('{x}', fcfa(shopFee(5000)));
-// Grendi takes nothing on a sale: the buyer pays the item + delivery (+ pickup-shop fee). Grendi earns from seller boosts only.
-const tot = o => o.price + o.fee + (o.relayFee||0);
+// ---- money model agreed with the client on 10-11 Dec 2026 ----
+// Buyer pays: items + delivery (+ urgent) + pickup-shop fee (if collecting at a shop) + Grendi Protection (600).
+// Seller gets: item price minus 5% commission. Rider keeps the whole delivery fee. Pickup shop gets 200 after collection.
+const ST = () => S.settings;
+const shopFee = () => ST().relayFee ?? 200;
+const rt = k => t(k).replace('{b}', fcfa(shopFee())).replace('{d}', ST().keepDays ?? 5);
+const commissionOf = price => Math.round(price * (ST().commissionPct ?? 5) / 100);
+const net = o => o.price - (o.commission ?? commissionOf(o.price));
+const shopPay = o => o.relayFee || o.relayFeeG || 0;          // what the pickup shop earns on this parcel
+const tot = o => o.price + o.fee + (o.relayFee||0) + (o.protect||0);
+const zoneKm = (a, b) => { if(a===b) return 1.5; const p = route(a,b); return Math.max(1.5, segLens(p).reduce((x,y)=>x+y,0) * KM_PX * 1.25); };
+const cityFee = km => Math.max(ST().minFee ?? 300, Math.round(km * (ST().perKm ?? 50) / 50) * 50);
+const kgOf = p => p.kg ?? (p.cat==='kids' ? 0.4 : 0.8);
+const interFee = kg => kg < 10 ? (ST().inter1 ?? 1000) : (ST().inter2 ?? 2000);
+const n1 = x => (Math.round(x*10)/10).toString().replace('.', S.lang==='fr'?',':'.');
+const oName = o => L(P(o.pid).name) + ((o.items||[]).length > 1 ? ` + ${o.items.length-1}` : '');
+const marketRelay = o => RELAYS[o.marketRelay] || Object.values(RELAYS).find(r=>r.zone===SELLERS[o.sid].zone) || relaysIn(cityOf(SELLERS[o.sid].zone), SELLERS[o.sid].zone)[0];
+const frozen = o => o.frozenUntil && o.frozenUntil > S.clock && o.status==='confirmed';
 const boostPrice = d => S.settings['boost'+d] ?? 0;
 const boosted = p => (p.boostUntil||0) > S.clock;
 const untilL = m => { const left = Math.max(0, m - S.clock), d = Math.floor(left/1440), h = Math.round((left%1440)/60); return `${hmd(m)} (${d ? d+(S.lang==='fr'?' j':' d')+(h?' '+h+' h':'') : h+' h'})`; };
+const interChip = () => `<span class="chip c-b">${ic('truck','')}${t('intercity')}</span>`;
 const sponsoredChip = () => `<span class="chip c-y">${ic('bolt','')}${t('sponsored')}</span>`;
-const sfee = zone => S.settings.sfees[zone] ?? Math.max(0, fee(zone)-300);
 const sellerRating = sid => { const r = S.reviews.filter(x=>x.sid===sid); return r.length ? (r.reduce((a,x)=>a+x.stars,0)/r.length) : SELLERS[sid].rating; };
 const stars = n => '★'.repeat(n) + '☆'.repeat(5-n);
 const demoOrder = () => [...S.orders].reverse().find(o=>o.demo);
@@ -342,6 +418,11 @@ function kindChip(p){ return p.kind==='wholesale' ? `<span class="chip c-b">${t(
 const I = {
   home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
   bag:'<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+  cart:'<path d="M3 4h2l2.5 11h11L21 7H6.2"/><circle cx="9" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/>',
+  camera:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
+  truck:'<path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+  download:'<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+  share:'<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 11l7.6-4M8.2 13l7.6 4"/>',
   chat:'<path d="M4 5h16v11H8l-4 4z"/>',
   user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',
   plus:'<path d="M12 5v14M5 12h14"/>',
@@ -423,7 +504,9 @@ function guide(){
 }
 function stage(){
   if(S.role==='admin') return S.sess.admin ? adminApp() : adminLogin();
-  return phone(S.sess[S.role] ? ({buyer:buyerApp, seller:sellerApp, rider:riderApp, relay:relayApp})[S.role]() : loginScreen(S.role));
+  // Buyers can browse (home, product, basket) without an account; they sign in only to buy, chat or see orders.
+  const browse = S.role==='buyer' && ['home','product','basket'].includes(S.nav.buyer.s);
+  return phone(S.sess[S.role] || browse ? ({buyer:buyerApp, seller:sellerApp, rider:riderApp, relay:relayApp})[S.role]() : loginScreen(S.role));
 }
 function phone(inner){
   const off = S.role==='rider' && S.rider.noData;
@@ -452,7 +535,8 @@ function loginScreen(role){
       <div class="note n-y">${ic('chat')}<span>${t('demoCode')}</span></div>
       <button class="btn" data-a="login-ok">${t('verify')}</button>`;
   }
-  return `<div class="body"><div class="login"><div class="hero"><span class="logo">g</span><h1>${hero[0]}</h1><p>${hero[1]}</p><span class="chip c-y" style="justify-self:start">${t(role)}</span></div><div class="box">${box}</div></div></div>`;
+  const backBrowse = role==='buyer' ? `<button class="btn sec sm" data-a="nav" data-v="home">${ic('back')}${t('browseFree')}</button>` : '';
+  return `<div class="body"><div class="login"><div class="hero"><span class="logo">g</span><h1>${hero[0]}</h1><p>${hero[1]}</p><span class="chip c-y" style="justify-self:start">${t(role)}</span></div><div class="box">${box}${backBrowse}</div></div></div>`;
 }
 function adminLogin(){
   return `<div class="alogin"><div class="brand" style="color:var(--ink)"><span class="logo">g</span>Grendi Ops</div><div><h2>${t('adminLogin')}</h2><p class="mut">${t('adminSub')}</p></div>
@@ -473,25 +557,28 @@ function buyerApp(){
   else if(n.s==='product') body = bProduct(n.id);
   else if(n.s==='chat') body = chatView('buyer', n.key);
   else if(n.s==='chats') body = chatList('buyer');
-  else if(n.s==='checkout') body = bCheckout(n.id);
+  else if(n.s==='checkout') body = bCheckout();
+  else if(n.s==='basket') body = bBasket();
   else if(n.s==='orders') body = bOrders();
   else if(n.s==='rchat') body = rChatView('buyer', n.id);
   else if(n.s==='order') body = bOrder(n.id);
   else body = profile('buyer');
   const myActive = S.orders.filter(o=>o.demo && RANK[o.status]>0 && RANK[o.status]<8).length;
-  return body + overlay() + tabs('buyer',[['home',t('home'),'home'],['chats',t('chats'),'chat'],['orders',t('orders'),'bag',myActive],['profile',t('profile'),'user']]);
+  const bn = (S.basket||{items:[]}).items.length;
+  return body + overlay() + tabs('buyer',[['home',t('home'),'home'],['basket',t('basket'),'cart',bn],['chats',t('chats'),'chat'],['orders',t('orders'),'bag',myActive],['profile',t('profile'),'user']]);
 }
 function bHome(){
   const f = S.filt;
-  const list = S.products.filter(p=>p.status==='live' && sellerCity(p.sid)===S.city && (f.cat==='all'||p.cat===f.cat) && (f.kind==='all'||p.kind===f.kind) && (!f.q || (L(p.name)+' '+SELLERS[p.sid].name).toLowerCase().includes(f.q.toLowerCase())))
-    .map((p,i)=>[p,i]).sort((a,b)=>(boosted(b[0])-boosted(a[0])) || (a[1]-b[1])).map(x=>x[0]); // boosted listings first, otherwise keep the usual order
+  // Nationwide (Zone A): the buyer's own city first, then other cities marked "Intercity". Boosted listings first inside each group.
+  const list = S.products.filter(p=>p.status==='live' && (f.cat==='all'||p.cat===f.cat) && (f.kind==='all'||p.kind===f.kind) && (!f.q || (L(p.name)+' '+SELLERS[p.sid].name).toLowerCase().includes(f.q.toLowerCase())))
+    .map((p,i)=>[p,i]).sort((a,b)=>((sellerCity(b[0].sid)===S.city)-(sellerCity(a[0].sid)===S.city)) || (boosted(b[0])-boosted(a[0])) || (a[1]-b[1])).map(x=>x[0]);
   const seg = (k, vals) => `<div class="seg">${vals.map(v=>`<button data-a="filt" data-k="${k}" data-v="${v}" aria-pressed="${f[k]===v}">${t(v)}</button>`).join('')}</div>`;
   return `<div class="body"><div class="ah" style="display:grid;gap:10px">
-     <div class="row sb"><div><span class="xs mut">${t('hello')}, Aïcha 👋</span><h2 style="font-size:20px">Grendi</h2></div><button class="chip c-n" data-a="loc-open" style="border:1px solid var(--line);cursor:pointer">${ic('pin','')}${S.bzone}, ${S.city} ▾</button></div>
+     <div class="row sb"><div><span class="xs mut">${S.sess.buyer ? t('hello')+', Aïcha 👋' : t('browseFree')}</span><h2 style="font-size:20px">Grendi</h2></div>${S.sess.buyer ? `<button class="chip c-n" data-a="loc-open" style="border:1px solid var(--line);cursor:pointer">${ic('pin','')}${S.bzone}, ${S.city} ▾</button>` : `<button class="btn sm" data-a="nav" data-v="profile">${t('signInBuy')}</button>`}</div>
      <label class="search">${ic('search')}<input id="q" placeholder="${t('searchPh')}" value="${esc(f.q)}" data-a="q"></label></div>
    <div class="pad">
      <div class="banner"><b>${t('bannerT')}</b><span>${t('bannerS')}</span></div>
-     <div class="note n-b" style="flex-wrap:wrap">${ic('pin')}<span style="flex:1;min-width:160px">${t('cityOnly')} <b>${S.city}</b></span><button class="btn sec sm" data-a="loc-open" style="margin-left:27px">${t('changeLoc')}</button></div>
+     <div class="note n-b" style="flex-wrap:wrap">${ic('pin')}<span style="flex:1;min-width:160px">${t('zoneNote')}</span><button class="btn sec sm" data-a="loc-open" style="margin-left:27px">${S.city} · ${t('changeLoc')}</button></div>
      ${seg('cat',['all','women','men','kids'])}
      ${seg('kind',['all','thrift','new','wholesale'])}
      <div class="row sb"><h3 style="font-size:16px">${t('near')}</h3><span class="xs mut">${list.length} ${t('results')}</span></div>
@@ -500,8 +587,8 @@ function bHome(){
 }
 function card(p){
   const s = SELLERS[p.sid]; const liked = S.likes[p.id];
-  return `<button class="pc" data-a="open" data-v="${p.id}"><div class="ph">${photo(p.img, L(p.name), 420)}<span class="tagl" style="display:flex;flex-direction:column;gap:4px;align-items:flex-start">${kindChip(p)}${boosted(p)?sponsoredChip():''}</span><span class="heart" data-a="like" data-v="${p.id}" style="color:${liked?'var(--red)':'var(--ink)'}">${liked?icFill('heart'):ic('heart')}</span></div>
-   <div class="meta"><span class="price">${fcfa(p.price)}</span><span class="nm">${esc(L(p.name))}</span><span class="loc">${s.zone} · ★ ${sellerRating(s.id).toFixed(1)} · ${p.sizes.join(', ')}</span></div></button>`;
+  return `<button class="pc" data-a="open" data-v="${p.id}"><div class="ph">${photo(p.img, L(p.name), 420)}<span class="tagl" style="display:flex;flex-direction:column;gap:4px;align-items:flex-start">${kindChip(p)}${boosted(p)?sponsoredChip():''}${sellerCity(p.sid)!==S.city?interChip():''}</span><span class="heart" data-a="like" data-v="${p.id}" style="color:${liked?'var(--red)':'var(--ink)'}">${liked?icFill('heart'):ic('heart')}</span></div>
+   <div class="meta"><span class="price">${fcfa(p.price)}</span><span class="nm">${esc(L(p.name))}</span><span class="loc">${s.zone}${sellerCity(p.sid)!==S.city?', '+sellerCity(p.sid):''} · ★ ${sellerRating(s.id).toFixed(1)} · ${p.sizes.join(', ')}</span></div></button>`;
 }
 function reviewsBlock(sid, max=3){
   const r = S.reviews.filter(x=>x.sid===sid).sort((a,b)=>b.t-a.t);
@@ -521,37 +608,74 @@ function bProduct(id){
      <div class="field"><label>${t('size')}</label><div class="sizes">${p.sizes.map(z=>`<button data-a="size" data-v="${esc(z)}" aria-pressed="${z===sizeSel}">${esc(z)}</button>`).join('')}</div></div>
      <div class="kv"><span>${t('condition')}</span><span class="b">${condL(p.cond)}</span></div>
      <p class="sm">${esc(L(p.desc))}</p>
-     <div class="card"><div class="seller"><span class="av" style="background:${s.color}">${initials(s.name)}</span><div style="flex:1"><b>${s.name}</b><div class="xs mut">${t(s.type)} · ${s.zone}, ${cityOf(s.zone)} · ★ ${sellerRating(s.id).toFixed(1)} · ${s.sales} ${t('sales')}</div></div><span class="chip c-g">${ic('shield')}${t('verified')}</span></div></div>
-     ${sellerCity(p.sid)!==S.city ? `<div class="note n-r">${ic('pin')}<span>${t('otherCity')} <b>${sellerCity(p.sid)}</b>. ${t('otherCityS')}</span></div>` : ''}
+     <div class="card"><div class="seller"><span class="av" style="background:${s.color}">${initials(s.name)}</span><div style="flex:1"><b>${s.name}</b><div class="xs mut">${t(s.type)} · ${s.zone}, ${cityOf(s.zone)} · ★ ${sellerRating(s.id).toFixed(1)} · ${s.sales} ${t('sales')}</div></div><span style="display:grid;gap:4px;justify-items:end"><span class="chip c-g">${ic('shield')}${t('verified')}</span>${s.home?`<span class="chip c-n">${t('privateSeller')}</span>`:''}</span></div></div>
+     ${sellerCity(p.sid)!==S.city ? `<div class="note n-b">${ic('truck')}<span><b>${t('interT')}</b><br>${t('interS').replace('{c}', sellerCity(p.sid)).replace('{kg}', n1(kgOf(p)))}</span></div>` : ''}
+     <a class="btn sec sm" href="https://wa.me/?text=${encodeURIComponent(L(p.name)+' · '+fcfa(p.price)+' · Grendi')}" target="_blank" rel="noopener" style="justify-self:start">${ic('share')}${t('shareWa')}</a>
      <div class="note n-g">${ic('shield')}<span>${t('escrowNote')}</span></div>
      ${reviewsBlock(p.sid)}
    </div>
-   <div class="stickybar"><button class="ib" data-a="call" data-v="${s.id}" aria-label="${t('call')}">${ic('phone')}</button><button class="btn sec sm" data-a="chat-open" data-v="${key}">${ic('chat')}${t('chat')}</button>
-     ${sellerCity(p.sid)!==S.city ? `<button class="btn" data-a="loc-open">${t('changeLoc')}</button>` : p.status!=='live' ? `<button class="btn" disabled>${t('soldOut')}</button>` : deal ? `<button class="btn" data-a="checkout" data-v="${id}">${t('buyAt')} ${fcfa(deal)}</button>` : p.neg ? `<div class="btns" style="grid-template-columns:1fr 1fr"><button class="btn y sm" data-a="offer-open" data-v="${key}">${t('makeOffer')}</button><button class="btn sm" data-a="checkout" data-v="${id}">${t('buy')}</button></div>` : `<button class="btn" data-a="checkout" data-v="${id}">${t('buy')}</button>`}
+   <div class="stickybar"><button class="ib" data-a="call" data-v="${s.id}" aria-label="${t('call')}">${ic('phone')}</button><button class="btn sec sm" data-a="chat-open" data-v="${key}" style="grid-column:2/-1">${ic('chat')}${t('chat')}</button>
+     ${p.status!=='live' ? `<button class="btn" disabled style="grid-column:1/-1">${t('soldOut')}</button>` : `<div class="btns" style="grid-column:1/-1;grid-template-columns:${p.neg&&!deal?'1fr ':''}1fr 1fr">${p.neg&&!deal?`<button class="btn y sm" data-a="offer-open" data-v="${key}">${t('makeOffer')}</button>`:''}<button class="btn sec sm" data-a="basket-add" data-v="${id}">${ic('cart')}${t('addBasket')}</button><button class="btn sm" data-a="buy-now" data-v="${id}">${deal?t('buyAt')+' '+fcfa(deal):t('buyNow')}</button></div>`}
    </div></div>`;
 }
-function bCheckout(id){
-  const p = P(id); const deal = S.deals[`${id}|Aïcha`]; const price = deal || p.price;
-  const city = S.city; const zones = CITIES[city].zones;
-  const z = zones.includes(ui.input.zone) ? ui.input.zone : S.bzone; const pay = ui.input.pay || 'momo'; const mode = ui.input.mode || 'home';
-  const rels = relaysIn(city, z); const rel = RELAYS[ui.input.relay] && cityOf(RELAYS[ui.input.relay].zone)===city ? RELAYS[ui.input.relay] : rels[0];
-  const f = fee(z);
+// One price calculation for the checkout screen, the payment sheet and the order itself.
+function quote(){
+  const b = S.basket || {items:[]}; if(!b.items.length) return null;
+  const sid = b.sid; const sz = SELLERS[sid].zone; const inter = cityOf(sz)!==S.city;
+  const items = b.items.map(x=>({...x, price: S.deals[`${x.pid}|Aïcha`] || P(x.pid).price}));
+  const price = items.reduce((a,x)=>a+x.price,0);
+  const kg = items.reduce((a,x)=>a+kgOf(P(x.pid)),0);
+  const zones = CITIES[S.city].zones;
+  const z = zones.includes(ui.input.zone) ? ui.input.zone : S.bzone;
+  const mode = inter ? 'relay' : (ui.input.mode || 'home');
+  const rels = relaysIn(S.city, z);
+  const rel = RELAYS[ui.input.relay] && cityOf(RELAYS[ui.input.relay].zone)===S.city ? RELAYS[ui.input.relay] : rels[0];
+  const urgent = !inter && !!ui.input.urgent;
+  const kmHome = inter ? 0 : zoneKm(sz, z), kmRelay = inter ? 0 : zoneKm(sz, rel.zone);
+  const base = inter ? interFee(kg) : cityFee(mode==='home' ? kmHome : kmRelay);
+  const urgentFee = urgent ? (ST().urgent ?? 500) : 0;
+  const dFee = base + urgentFee; const sFee = mode==='relay' ? shopFee() : 0; const protect = ST().protect ?? 600;
+  return {sid, sz, inter, items, price, kg, z, zones, mode, rels, rel, urgent, urgentFee, kmHome, kmRelay, base, dFee, sFee, protect, total: price + dFee + sFee + protect,
+    homeFee: inter ? 0 : cityFee(kmHome), relayFee: inter ? interFee(kg) : cityFee(kmRelay)};
+}
+function bBasket(){
+  const b = S.basket || {items:[]};
+  if(!b.items.length) return `<div class="body"><div class="ah"><h2>${t('basket')}</h2></div><div class="pad"><div class="empty">${ic('cart')}${t('basketEmpty')}<button class="btn sm" data-a="nav" data-v="home">${t('home')}</button></div></div></div>`;
+  const s = SELLERS[b.sid]; const q = quote();
+  return `<div class="body"><div class="ah"><h2>${t('basket')}</h2><span class="chip c-n">${b.items.length} ${t('itemsN')}</span></div><div class="pad">
+    <div class="card"><div class="seller"><span class="av" style="background:${s.color}">${initials(s.name)}</span><div style="flex:1"><b>${s.name}</b><div class="xs mut">${s.zone}, ${cityOf(s.zone)}</div></div>${q.inter?interChip():''}</div><p class="xs mut">${t('oneSeller')}</p></div>
+    ${q.items.map((x,i)=>{ const p=P(x.pid); return `<div class="li"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(L(p.name))}</span><span class="xs mut">${t('size')} ${esc(x.size)}</span><b class="sm">${fcfa(x.price)}</b></span><button class="btn sec sm" data-a="basket-rm" data-v="${i}">${t('remove')}</button></div>`; }).join('')}
+    <div class="card"><div class="kv tot"><span>${t('subtotal')}</span><span>${fcfa(q.price)}</span></div></div>
+    <button class="btn" data-a="nav" data-v="checkout">${t('toCheckout')}</button>
+  </div></div>`;
+}
+function bCheckout(){
+  const q = quote(); if(!q) return bBasket();
+  const {z, zones, mode, rels, rel, inter, items} = q; const city = S.city; const pay = ui.input.pay || 'momo';
   const pm = (v, label, sw) => `<button class="li" data-a="pay" data-v="${v}" style="${pay===v?'border-color:var(--g);background:var(--g-soft)':''}"><span class="av" style="background:${sw};color:${v==='momo'?'#111':'#fff'};font-size:11px">${v==='momo'?'MTN':'OM'}</span><span class="mid"><span class="nm">${label}</span><span class="xs mut">+237 ${BUYER.phone}</span></span>${pay===v?ic('check'):''}</button>`;
-  const md = (v, title, sub, icn) => `<button class="li" data-a="mode" data-v="${v}" style="align-items:flex-start;${mode===v?'border-color:var(--g);background:var(--g-soft)':''}"><span class="av" style="background:${mode===v?'var(--g)':'var(--soft)'};color:${mode===v?'#fff':'var(--mut)'}">${ic(icn)}</span><span class="mid"><span class="nm">${title}</span><span class="xs mut" style="white-space:normal">${sub}</span></span><b class="sm">${fcfa(v==='home'?f:sfee(rel.zone)+shopFee(price))}</b></button>`;
-  const relayList = mode==='relay' ? `<div class="field"><label>${t('chooseRelay')}</label><div style="display:grid;gap:8px">${rels.map(r=>`<button class="li" data-a="relay-pick" data-v="${r.id}" style="${rel.id===r.id?'border-color:#B4236F;background:#FBE9F2':''}"><span class="av" style="background:${r.color}">${ic('bag')}</span><span class="mid"><span class="nm">${esc(r.name)}</span><span class="xs mut" style="white-space:normal">${esc(L(r.addr))} · ${t('openH')} ${r.hours}</span></span>${rel.id===r.id?ic('check'):''}</button>`).join('')}</div><span class="xs mut">${rt('relayPaid')}</span></div>` : '';
-  const dFee = mode==='home' ? f : sfee(rel.zone); const sFee = mode==='relay' ? shopFee(price) : 0;
-  return `<div class="body"><div class="ah"><button class="ib" data-a="back">${ic('back')}</button><h2>${t('checkout')}</h2></div><div class="pad">
-    <div class="li"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(L(p.name))}</span><span class="xs mut">${SELLERS[p.sid].name} · ${t('size')} ${esc(ui.input.size||p.sizes[0])}</span></span><span class="b">${fcfa(price)}</span></div>
-    <div class="field"><label>${t('deliveryMode')} · ${city}</label><div style="display:grid;gap:8px">${md('home',t('homeDel'),t('homeDelS'),'home')}${md('relay',t('relayDel'),t('relayDelS'),'bag')}</div></div>
+  const md = (v, title, sub, icn, f) => `<button class="li" data-a="mode" data-v="${v}" style="align-items:flex-start;${mode===v?'border-color:var(--g);background:var(--g-soft)':''}"><span class="av" style="background:${mode===v?'var(--g)':'var(--soft)'};color:${mode===v?'#fff':'var(--mut)'}">${ic(icn)}</span><span class="mid"><span class="nm">${title}</span><span class="xs mut" style="white-space:normal">${sub}</span></span><b class="sm">${fcfa(f)}</b></button>`;
+  const relayList = mode==='relay' ? `<div class="field"><label>${t('chooseRelay')}</label><div style="display:grid;gap:8px">${rels.map(r=>`<button class="li" data-a="relay-pick" data-v="${r.id}" style="${rel.id===r.id?'border-color:#B4236F;background:#FBE9F2':''}"><span class="av" style="background:${r.color}">${ic('bag')}</span><span class="mid"><span class="nm">${esc(r.name)}</span><span class="xs mut" style="white-space:normal">${esc(L(r.addr))} · ${t('openDays')} ${r.hours}</span></span>${rel.id===r.id?ic('check'):''}</button>`).join('')}</div><span class="xs mut">${rt('relayPaid')}</span></div>` : '';
+  const kmL = km => t('kmFee').replace('{k}', n1(km)).replace('{r}', fcfa(ST().perKm)).replace('{m}', fcfa(ST().minFee));
+  const modes = inter ? `<div class="note n-b">${ic('truck')}<span><b>${t('interT')}</b><br>${t('interS').replace('{c}', cityOf(q.sz)).replace('{kg}', n1(q.kg))}<br><span class="xs">${t('expressNA')}</span></span></div>`
+    : `<div style="display:grid;gap:8px">${md('home',t('homeDel'),t('homeDelS')+' '+kmL(q.kmHome),'home',q.homeFee)}${md('relay',t('relayDel'),t('relayDelS')+' '+kmL(q.kmRelay),'bag',q.relayFee+shopFee())}</div>
+      <div class="toggle"><span><b>${t('urgentT')}</b><br><span class="xs mut">${t('urgentS').replace('{u}', fcfa(ST().urgent))}</span></span><button class="sw" data-a="urgent" aria-pressed="${q.urgent}" aria-label="${t('urgentL')}"></button></div>`;
+  return `<div class="body"><div class="ah"><button class="ib" data-a="nav" data-v="basket">${ic('back')}</button><h2>${t('checkout')}</h2></div><div class="pad">
+    ${items.map(x=>{ const p=P(x.pid); return `<div class="li"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(L(p.name))}</span><span class="xs mut">${SELLERS[p.sid].name} · ${t('size')} ${esc(x.size)}</span></span><span class="b">${fcfa(x.price)}</span></div>`; }).join('')}
+    <div class="field"><label>${t('deliveryMode')} · ${city}</label>${modes}</div>
     ${relayList}
     ${mode==='home' ? `<div class="card"><b>${t('deliverTo')}</b>
       <div class="field"><label>${t('zone')} · ${city}</label><select class="inp" id="zone" data-a="zone">${zones.map(x=>`<option ${x===z?'selected':''}>${x}</option>`).join('')}</select></div>
       <div class="field"><label>${t('landmark')}</label><input class="inp" id="landmark" placeholder="${t('landmarkPh')}" value="${esc(ui.input.landmark ?? (S.lang==='fr'?'Carrefour '+z+', derrière la pharmacie':z+' junction, behind the pharmacy'))}"></div>
       <div class="kv"><span>${t('phone')}</span><span>+237 ${BUYER.phone}</span></div></div>` : ''}
-    <div class="field"><label>${t('payWith')}</label><div style="display:grid;gap:8px">${pm('momo',t('momo'),'var(--mtn)')}${pm('om',t('om'),'var(--orange)')}</div></div>
-    <div class="card"><div class="kv"><span>${t('item')}</span><span>${fcfa(price)}</span></div><div class="kv"><span>${mode==='home'?t('delivery')+' ('+z+')':t('relayDelFee')}</span><span>${fcfa(dFee)}</span></div>${mode==='relay'?`<div class="kv"><span>${t('relayShopFee')}<br><span class="xs">${rt('relayFeeHow').replace('{v}', fcfa(price))}</span></span><span>${fcfa(sFee)}</span></div>`:''}<div class="divider"></div><div class="kv tot"><span>${t('totalL')}</span><span>${fcfa(price+dFee+sFee)}</span></div></div>
-    <div class="note n-g">${ic('shield')}<span>${t('lg1')}.</span></div>
-    <button class="btn" data-a="pay-go" data-v="${id}" data-relay="${rel.id}">${t('pay')+' '+fcfa(price+dFee+sFee)}</button>
+    <div class="field"><label>${t('payWith')}</label><div style="display:grid;gap:8px">${pm('momo',t('momo'),'var(--mtn)')}${pm('om',t('om'),'var(--orange)')}</div><span class="xs mut">${t('noCod')}</span></div>
+    <div class="card"><div class="kv"><span>${items.length>1?items.length+' '+t('itemsN'):t('item')}</span><span>${fcfa(q.price)}</span></div>
+      <div class="kv"><span>${inter?t('klando')+' · '+t('intercity'):mode==='home'?t('delivery')+' ('+z+')':t('relayDelFee')}</span><span>${fcfa(q.base)}</span></div>
+      ${q.urgent?`<div class="kv"><span>${t('urgentL')}</span><span>${fcfa(q.urgentFee)}</span></div>`:''}
+      ${mode==='relay'?`<div class="kv"><span>${t('relayShopFee')}</span><span>${fcfa(q.sFee)}</span></div>`:''}
+      <div class="kv"><span>${t('protect')}<br><span class="xs">${t('protectS')}</span></span><span>${fcfa(q.protect)}</span></div>
+      <div class="divider"></div><div class="kv tot"><span>${t('totalL')}</span><span>${fcfa(q.total)}</span></div></div>
+    <div class="note n-g">${ic('shield')}<span>${t('escrowNote')}</span></div>
+    <button class="btn" data-a="pay-go" data-relay="${rel.id}">${t('pay')+' '+fcfa(q.total)}</button>
   </div></div>`;
 }
 function bOrders(){
@@ -561,7 +685,19 @@ function bOrders(){
 function orderRow(o, screen, extra=''){
   const p = P(o.pid);
   const chip = RANK[o.status]===0 ? 'c-r' : o.status==='completed' ? 'c-g' : o.status==='disputed' ? 'c-r' : 'c-y';
-  return `<button class="li" data-a="go" data-s="${screen}" data-v="${o.id}"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(L(p.name))}</span><span class="xs mut">${o.id} · ${fcfa(S.role==='seller' ? o.price : tot(o))}${extra}</span><span><span class="chip ${chip}">${t('st_'+o.status)}</span></span></span></button>`;
+  return `<button class="li" data-a="go" data-s="${screen}" data-v="${o.id}"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(oName(o))}</span><span class="xs mut">${o.id} · ${fcfa(S.role==='seller' ? net(o) : tot(o))}${o.urgent?' · '+t('urgentL'):''}${o.inter?' · '+t('intercity'):''}${extra}</span><span><span class="chip ${chip}">${t('st_'+o.status)}</span></span></span></button>`;
+}
+function itemsList(o){
+  return (o.items || [{pid:o.pid, size:o.size, price:o.price}]).map(x=>{ const p=P(x.pid); return `<div class="li"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(L(p.name))}</span><span class="xs mut">${SELLERS[o.sid].name} · ${t('size')} ${esc(x.size)}</span></span><span class="b sm">${fcfa(x.price)}</span></div>`; }).join('');
+}
+function feeLines(o){
+  const kv = (a,b) => `<div class="kv"><span>${a}</span><span>${b}</span></div>`;
+  return kv((o.items||[]).length>1 ? o.items.length+' '+t('itemsN') : t('item'), fcfa(o.price))
+    + kv(o.inter ? t('klando')+' · '+t('intercity') : o.mode==='relay' ? t('relayDelFee') : t('delivery')+' ('+o.zone+')', fcfa(o.fee - (o.urgentFee||0)))
+    + (o.urgentFee ? kv(t('urgentL'), fcfa(o.urgentFee)) : '')
+    + (o.relayFee ? kv(t('relayShopFee'), fcfa(o.relayFee)) : '')
+    + (o.protect ? kv(t('protect'), fcfa(o.protect)) : '')
+    + `<div class="kv tot"><span>${t('totalL')}</span><span>${fcfa(tot(o))}</span></div>`;
 }
 const FLOW = o => o.mode==='relay' ? ['placed','confirmed','ready','assigned','picked','atshop','delivered','completed'] : ['placed','confirmed','ready','assigned','picked','delivered','completed'];
 function trackList(o){
@@ -602,12 +738,14 @@ function bOrder(id){
       <button class="btn" data-a="rate-send" data-v="${o.id}" ${ui.input.stars?'':'disabled'}>${t('publishReview')}</button></div>` :
     mine ? `<div class="card"><b>${t('yourReview')}</b><span class="stars-s">${stars(mine.stars)}</span><p class="sm">${esc(L(mine.text))}</p><span class="xs mut">${t('rateThanks')}</span></div>` : '';
   return `<div class="body"><div class="ah"><button class="ib" data-a="nav" data-v="orders">${ic('back')}</button><h2>${o.id}</h2><span class="chip ${r===0||o.status==='disputed'?'c-r':done?'c-g':'c-y'}">${t('st_'+o.status)}</span></div><div class="pad">
-    ${(r>=3 && r<=5) ? trackMap(o,'buyer') : ''}${top}${rider}
+    ${o.inter && o.status==='picked' ? interCard(o) : (r>=3 && r<=5) ? trackMap(o,'buyer') : ''}${top}${rider}
     ${rate}
     <div class="card">${trackList(o)}</div>
-    <div class="li"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(L(p.name))}</span><span class="xs mut">${s.name} · ${t('size')} ${esc(o.size)}</span></span></div>
-    <div class="card"><div class="kv"><span>${t('item')}</span><span>${fcfa(o.price)}</span></div><div class="kv"><span>${o.mode==='relay'?t('relayDelFee'):t('delivery')+' ('+o.zone+')'}</span><span>${fcfa(o.fee)}</span></div>${o.mode==='relay'?`<div class="kv"><span>${t('relayShopFee')}<br><span class="xs">${rt('relayFeeHow').replace('{v}', fcfa(o.price))}</span></span><span>${fcfa(o.relayFee)}</span></div>`:''}<div class="kv tot"><span>${t('totalL')}</span><span>${fcfa(tot(o))}</span></div><div class="kv"><span>${t('payWith')}</span><span>${t(o.pay)}</span></div>
+    ${o.dueBy && r>0 && r<7 ? `<div class="note n-b">${ic('truck')}<span>${t('dueBy')} <b>${hmd(o.dueBy)}</b>${o.urgent?' · '+t('urgentL'):''}${o.inter?' · '+t('klandoTrip'):''}</span></div>` : ''}
+    ${itemsList(o)}
+    <div class="card">${feeLines(o)}<div class="kv"><span>${t('payWith')}</span><span>${t(o.pay)}</span></div>
     ${r>0 && r<8 ? `<div class="note n-g">${ic('shield')}<span>${t('heldBy')} : <b>${fcfa(tot(o))}</b></span></div>`:''}</div>
+    ${o.status==='delivered'||o.status==='completed' ? `<p class="xs mut">${t('returnsNote')}</p>` : ''}
     <button class="btn sec" data-a="chat-open" data-v="${o.pid}|Aïcha">${ic('chat')}${t('chat')} · ${s.name}</button>
     ${S.rchats[o.id] && !S.rchats[o.id].open ? `<button class="btn sec" data-a="rchat-open" data-v="${o.id}">${ic('chat')}${t('riderChat')} · ${t('chatShut')}</button>` : ''}
   </div></div>`;
@@ -717,6 +855,15 @@ function overlay(){
       <div class="field"><label>${t('payWith')}</label><div style="display:grid;gap:8px">${pm('momo',t('momo'),'var(--mtn)')}${pm('om',t('om'),'var(--orange)')}</div></div>
       <button class="btn" data-a="boost-go" data-v="${p.id}">${ic('bolt')}${t('boostPay')} · ${fcfa(boostPrice(d))}</button></div></div>`;
   }
+  if(o.type==='swap'){
+    return `<div class="ov" data-a="ov-close"><div class="sheet" data-stop><span class="grab"></span><h3>${t('swapT')}</h3><p class="sm">${t('swapS').replace('{s}', '<b>'+esc(SELLERS[S.basket.sid].name)+'</b>')}</p>
+      <div class="btns"><button class="btn sec" data-a="ov-close">${t('keepBasket')}</button><button class="btn" data-a="basket-swap">${t('swapYes')}</button></div></div></div>`;
+  }
+  if(o.type==='fail'){
+    return `<div class="ov" data-a="ov-close"><div class="sheet" data-stop><span class="grab"></span><h3>${t('failT')}</h3><p class="sm">${t('failS')}</p>
+      <div class="row">${[1,2,3].map(n=>`<span class="chip c-n">${ic('phone')} ${n}</span>`).join('')}<span class="chip c-n">10 ${t('minutes')}</span></div>
+      <button class="btn y" data-a="fail-go" data-v="${o.oid}">${ic('camera')}${t('failGo')}</button></div></div>`;
+  }
   if(o.type==='edit'){
     const p = P(o.pid);
     return `<div class="ov" data-a="ov-close"><div class="sheet" data-stop><span class="grab"></span><h3>${t('editPrice')}</h3><p class="sm mut">${esc(L(p.name))}</p><div class="cc"><input class="inp" id="edit-price" inputmode="numeric" value="${p.price}" style="font:800 22px/1 var(--disp)" data-autofocus><span class="pre">FCFA</span></div><button class="btn" data-a="edit-save" data-v="${p.id}">${t('save')}</button></div></div>`;
@@ -731,11 +878,17 @@ function profile(role){
    <div class="card"><div class="seller"><span class="av" style="background:${who.c};width:52px;height:52px;font-size:18px">${initials(who.n)}</span><div style="flex:1"><b style="font-size:16px">${esc(who.n)}</b><div class="xs mut">${esc(who.s)}</div></div>${role!=='buyer'?`<span class="chip c-g">${ic('shield')}${t('verified')}</span>`:''}</div></div>
    <div class="card"><div class="row sb"><span class="row">${ic('globe')}<b>${t('language')}</b></span><div class="seg"><button data-a="lang" data-v="fr" aria-pressed="${S.lang==='fr'}">Français</button><button data-a="lang" data-v="en" aria-pressed="${S.lang==='en'}">English</button></div></div></div>
    ${role==='buyer'?`<button class="li" data-a="loc-open">${ic('pin')}<span class="mid"><span class="nm">${t('location')}</span><span class="xs mut">${S.bzone}, ${S.city}</span></span><span class="chip c-n">${t('changeLoc')}</span></button>`:''}
+   ${role==='buyer'?wishBlock():''}
+   ${role==='buyer'?`<div class="card"><div class="row sb"><b>${t('referral')}</b><span class="chip c-y" style="font:800 14px/1 var(--disp);letter-spacing:.08em">AICHA500</span></div><p class="sm mut">${t('referralS').replace('{r}', fcfa(ST().referral ?? 500))}</p><a class="btn sec sm" href="https://wa.me/?text=${encodeURIComponent('Grendi · AICHA500')}" target="_blank" rel="noopener" style="justify-self:start">${ic('share')}${t('shareWa')}</a></div>`:''}
    ${role==='buyer'?`<div class="toggle"><span><b>${t('dataSaver')}</b><br><span class="xs mut">${t('dataSaverS')}</span></span><button class="sw" data-a="saver" aria-pressed="${S.dataSaver}" aria-label="${t('dataSaver')}"></button></div>`:''}
-   <div class="card"><div class="row">${ic('shield')}<b>${t('help')}</b></div><p class="sm mut">${t('scam')}</p></div>
+   <div class="card"><div class="row">${ic('shield')}<b>${t('help')}</b></div><p class="sm mut">${t('scam')}</p><p class="sm mut">${t('support')}</p></div>
    <button class="btn sec" data-a="logout">${ic('out')}${t('logout')}</button></div></div>`;
 }
 
+function wishBlock(){
+  const w = S.products.filter(p=>S.likes[p.id]);
+  return `<div class="card"><b>${ic('heart')} ${t('wishlist')}</b>${w.length ? w.map(p=>`<button class="li" data-a="open" data-v="${p.id}" style="border:0;padding:4px 0"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(L(p.name))}</span><span class="xs mut">${fcfa(p.price)}</span></span></button>`).join('') : `<p class="sm mut">${t('wishEmpty')}</p>`}</div>`;
+}
 /* ================= seller ================= */
 function sellerApp(){
   const n = S.nav.seller; let body;
@@ -751,9 +904,9 @@ function sellerApp(){
   return body + overlay() + tabs('seller',[['dash',t('dash'),'home'],['listings',t('listings'),'list'],['add',t('sell'),'plus'],['chats',t('chats'),'chat',pendOffers],['profile',t('profile'),'user']]);
 }
 function sellerMoney(sid){
-  // The seller always receives 100% of the item price: Grendi's fee and delivery are paid by the buyer.
+  // The seller receives the item price minus Grendi's 5% commission. Delivery and the Protection fee are paid by the buyer.
   let held=0, frozen=0, paid=148500;
-  S.orders.filter(o=>o.sid===sid).forEach(o=>{ const r=RANK[o.status]; if(o.status==='completed') paid += o.price; else if(o.status==='disputed') frozen += o.price; else if(r>0) held += o.price; });
+  S.orders.filter(o=>o.sid===sid).forEach(o=>{ const r=RANK[o.status]; if(o.status==='completed') paid += net(o); else if(o.status==='disputed') frozen += net(o); else if(r>0) held += net(o); });
   return {held, frozen, paid};
 }
 function sDash(){
@@ -779,10 +932,17 @@ function sOrder(id){
   if(o.status==='placed'){
     const left = S.settings.confirmH*60 - (S.clock - o.events[0].t);
     act = `<div class="note n-y">${ic('bell')}<span>${t('timeLeft')} : <b>${dur(Math.max(0,left))}</b></span></div><div class="btns"><button class="btn red" data-a="s-decline" data-v="${id}">${t('declineOrder')}</button><button class="btn" data-a="s-confirm" data-v="${id}">${t('confirmOrder')}</button></div>`;
+  } else if(o.status==='confirmed' && frozen(o)){
+    act = `<div class="note n-b">${ic('bag')}<span>${t('aMerge')} · ${esc(RELAYS[o.relay].name)}<br>${t('freezeLeft')} : <b>${hmd(o.frozenUntil)}</b></span></div>`;
   } else if(o.status==='confirmed'){
-    act = `<button class="btn" data-a="s-ready" data-v="${id}">${ic('bag')}${t('markReady')}</button>`;
+    const ho = ui.input.hand || 'door'; const mk = marketRelay(o);
+    const opt = (v, title, sub) => `<button class="li" data-a="hand" data-v="${v}" style="align-items:flex-start;${ho===v?'border-color:var(--g);background:var(--g-soft)':''}"><span class="av" style="background:${ho===v?'var(--g)':'var(--soft)'};color:${ho===v?'#fff':'var(--mut)'}">${ic(v==='door'?'home':'bag')}</span><span class="mid"><span class="nm">${title}</span><span class="xs mut" style="white-space:normal">${sub}</span></span></button>`;
+    act = `<div class="field"><label>${t('handT')}</label><div style="display:grid;gap:8px">${opt('door',t('handDoor'),t('handDoorS'))}${opt('market',t('handMarket'),t('handMarketS')+' '+esc(mk.name)+', '+mk.zone+'.')}</div></div>
+      <button class="btn" data-a="s-ready" data-v="${id}">${ic('bag')}${ho==='market'?t('marketDone'):t('markReady')}</button>`;
   } else if(o.status==='ready'){
-    act = trackMap(o,'seller');
+    act = (o.handover==='market' ? `<div class="note n-g">${ic('check')}<span>${t('marketCode')} <b>${esc(marketRelay(o).name)}</b> (${o.marketCode}). ${t('marketWait')}</span></div>` : '') + trackMap(o,'seller');
+  } else if(o.status==='assigned' && o.handover==='market'){
+    act = `<div class="note n-g">${ic('check')}<span>${t('marketCode')} <b>${esc(marketRelay(o).name)}</b>. ${t('marketWait')}</span></div>` + trackMap(o,'seller');
   } else if(o.status==='assigned'){
     act = trackMap(o,'seller') + `<div class="card"><div class="seller"><span class="av" style="background:var(--g2)">${initials(RIDER.name)}</span><div style="flex:1"><b>${RIDER.name}</b> <span class="xs mut">${t('riderComing')}</span><div class="xs mut">${RIDER.bike}</div></div><button class="ib" data-a="call" data-v="rider">${ic('phone')}</button></div>
       <div class="field"><label>${t('enterPickup')}</label><input class="inp" id="pk-code" inputmode="numeric" maxlength="4" placeholder="••••" style="font:800 24px/1 var(--disp);letter-spacing:.3em;text-align:center"></div><p class="xs mut">${t('pickupHint')}</p>${ui.err?`<p class="xs" style="color:var(--red)">${t('wrongCode')}</p>`:''}<button class="btn" data-a="s-pickup" data-v="${id}">${t('validate')}</button></div>`;
@@ -796,12 +956,13 @@ function sOrder(id){
     const d = S.disputes.find(x=>x.oid===o.id);
     act = `<div class="note n-r">${ic('alert')}<span>${t('sellerFrozen')}${d?`<br><b>${t(d.reason)}</b> · « ${esc(L(d.claim))} »`:''}</span></div>`;
   } else if(o.status==='completed'){
-    act = `<div class="note n-g">${ic('coins')}<span>${t('paidTo')} MTN MoMo +237 ${SELLERS[o.sid].phone} : <b>${fcfa(o.price)}</b>${o.autoReleased?' · '+t('autoReleased'):''}</span></div>`;
+    act = `<div class="note n-g">${ic('coins')}<span>${t('paidTo')} MTN MoMo +237 ${SELLERS[o.sid].phone} : <b>${fcfa(net(o))}</b>${o.autoReleased?' · '+t('autoReleased'):''}</span></div>`;
   }
   return `<div class="body"><div class="ah"><button class="ib" data-a="nav" data-v="dash">${ic('back')}</button><h2>${o.id}</h2><span class="chip ${RANK[o.status]===0?'c-r':o.status==='completed'?'c-g':'c-y'}">${t('st_'+o.status)}</span></div><div class="pad">
-    <div class="li"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(L(p.name))}</span><span class="xs mut">${t('size')} ${esc(o.size)} · ${o.buyer} · ${o.zone}</span></span></div>
+    <p class="sm mut">${o.buyer} · ${o.mode==='relay'?esc(RELAYS[o.relay].name)+', ':''}${o.zone}${o.inter?', '+cityOf(o.zone)+' · '+t('intercity'):''}${o.urgent?' · '+t('urgentL'):''}</p>
+    ${itemsList(o)}
     ${act}
-    <div class="card"><div class="kv"><span>${t('price')}</span><span>${fcfa(o.price)}</span></div><div class="kv"><span>${t('sellerFeesL')}<br><span class="xs">${t('paidByBuyer')}</span></span><span>0 FCFA</span></div><div class="divider"></div><div class="kv tot"><span>${t('youGet')}</span><span>${fcfa(o.price)}</span></div><div class="kv"><span>${t('payWith')}</span><span>${t(o.pay)}</span></div></div>
+    <div class="card"><div class="kv"><span>${t('price')}</span><span>${fcfa(o.price)}</span></div><div class="kv"><span>${t('commissionL')}</span><span>− ${fcfa(o.commission ?? commissionOf(o.price))}</span></div><div class="divider"></div><div class="kv tot"><span>${t('youGet')}</span><span>${fcfa(net(o))}</span></div><div class="kv"><span>${t('payWith')}</span><span>${t(o.pay)}</span></div></div>
     <div class="note n-g">${ic('check')}<span>${t('sellerFree')}</span></div>
     <div class="card">${trackList(o)}</div>
   </div></div>`;
@@ -843,52 +1004,68 @@ function riderApp(){
 }
 function rHome(){
   const r = S.rider;
-  const all = S.orders.filter(o=>o.status==='ready');
-  const jobs = all.filter(o=>sellerCity(o.sid)===r.city);
+  // Every rider sees every job in their city; intercity jobs only show for Klando drivers. First to accept gets it.
+  const kl = r.vehicle==='klando';
+  const all = S.orders.filter(o=>o.status==='ready' && o.demo);
+  const inCity = all.filter(o=>sellerCity(o.sid)===r.city);
+  const jobs = inCity.filter(o=>!!o.inter===kl);
+  const interHidden = kl ? 0 : inCity.filter(o=>o.inter).length;
   const other = all.filter(o=>sellerCity(o.sid)!==r.city);
   const active = S.orders.filter(o=>o.demo && (o.status==='assigned'||o.status==='picked'));
   const oc = other.length ? sellerCity(other[0].sid) : null;
-  return `<div class="body"><div class="ah"><span class="av" style="background:var(--g2);width:38px;height:38px">${initials(RIDER.name)}</span><h2>${RIDER.name}<br><span class="xs mut" style="font-family:var(--body);font-weight:500">${RIDER.bike} · ${r.city}</span></h2></div><div class="pad">
+  return `<div class="body"><div class="ah"><span class="av" style="background:var(--g2);width:38px;height:38px">${initials(RIDER.name)}</span><h2>${RIDER.name}<br><span class="xs mut" style="font-family:var(--body);font-weight:500">${t(r.vehicle||'moto')} · LT 482 AB · ${r.city}</span></h2></div><div class="pad">
     <div class="toggle"><span><b>${r.online?t('online'):t('offline')}</b><br><span class="xs mut">${t('onlineS')}</span></span><button class="sw" data-a="online" aria-pressed="${r.online}" aria-label="${t('online')}"></button></div>
     <div class="field"><label>${t('workCity')}</label><div class="seg">${Object.keys(CITIES).map(c=>`<button data-a="rider-city" data-v="${c}" aria-pressed="${r.city===c}">${c}</button>`).join('')}</div></div>
+    <div class="field"><label>${t('vehicle')}</label><div class="seg">${['moto','car','taxi','klando'].map(v=>`<button data-a="vehicle" data-v="${v}" aria-pressed="${(r.vehicle||'moto')===v}">${t(v)}</button>`).join('')}</div></div>
     <div class="stats"><div class="stat"><span>${t('todayEarn')}</span><b>${fcfa(r.earnedToday)}</b></div><div class="stat"><span>${t('deliveries')}</span><b>${r.trips}</b></div></div>
+    <p class="xs mut">${t('allSee')}</p>
+    ${interHidden ? `<div class="note n-b">${ic('truck')}<span style="flex:1">${interHidden} ${t('interJobs')}</span><button class="btn sm" data-a="vehicle" data-v="klando">${t('klando')}</button></div>` : ''}
     ${oc && !active.length ? `<div class="note n-y">${ic('bike')}<span style="flex:1">${other.length} ${t('jobsOther')} <b>${oc}</b></span><button class="btn sm" data-a="rider-city" data-v="${oc}">${t('switchCity')} ${oc}</button></div>` : ''}
     ${active.map(o=>`<button class="li" data-a="go" data-s="job" data-v="${o.id}" style="border-color:var(--g)"><span class="av" style="background:var(--g)">${ic('bike')}</span><span class="mid"><span class="nm">${o.id} · ${t('st_'+o.status)}</span><span class="xs mut">${SELLERS[o.sid].zone} → ${o.mode==='relay'?RELAYS[o.relay].name:o.zone}</span></span>${ic('back','')}</button>`).join('')}
-    ${!r.online ? `<div class="empty">${ic('bike')}${t('offline')}</div>` : jobs.length ? jobs.map(o=>{ const s=SELLERS[o.sid]; const dest = o.mode==='relay' ? `<b>${esc(RELAYS[o.relay].name)}</b> · ${RELAYS[o.relay].zone}` : `<b>${o.buyer}</b> · ${o.zone}`; return `<div class="job"><div class="row sb"><b style="font-size:16px">${t('newJob')}</b><span class="chip c-y">${fcfa(o.riderFee)}</span></div><div class="ring"><i></i></div>
-      <div class="route"><i style="background:var(--y)"></i><span><span class="xs" style="color:#9fb3aa">${t('pickup')}</span><br><b>${s.name}</b> · ${s.zone}</span><span class="ln"></span><span></span><i style="background:${o.mode==='relay'?'#E26AA6':'var(--g2)'}"></i><span><span class="xs" style="color:#9fb3aa">${o.mode==='relay'?t('toRelayL'):t('dropoff')}</span><br>${dest}</span></div>
-      <div class="row sb sm"><span style="color:#9fb3aa">≈ 6,4 km · 22 ${t('minutes')}</span><span>${t(o.pay)} ✓</span></div>
+    ${!r.online ? `<div class="empty">${ic('bike')}${t('offline')}</div>` : jobs.length ? jobs.map(o=>{ const s=SELLERS[o.sid]; const dest = o.mode==='relay' ? `<b>${esc(RELAYS[o.relay].name)}</b> · ${RELAYS[o.relay].zone}` : `<b>${o.buyer}</b> · ${o.zone}`; const pk = o.handover==='market' ? `<b>${esc(marketRelay(o).name)}</b> · ${marketRelay(o).zone}` : `<b>${s.name}</b> · ${s.zone}`; return `<div class="job"><div class="row sb"><b style="font-size:16px">${t('newJob')}${o.urgent?' · '+t('urgentL'):''}${o.inter?' · '+t('intercity'):''}</b><span class="chip c-y">${fcfa(o.riderFee)}</span></div><div class="ring"><i></i></div>
+      <div class="route"><i style="background:var(--y)"></i><span><span class="xs" style="color:#9fb3aa">${t('pickup')}</span><br>${pk}</span><span class="ln"></span><span></span><i style="background:${o.mode==='relay'?'#E26AA6':'var(--g2)'}"></i><span><span class="xs" style="color:#9fb3aa">${o.mode==='relay'?t('toRelayL'):t('dropoff')}</span><br>${dest}</span></div>
+      <div class="row sb sm"><span style="color:#9fb3aa">${o.inter ? `${sellerCity(o.sid)} → ${cityOf(o.zone)} · ${n1(o.kg||1)} kg` : `≈ ${n1(zoneKm(s.zone, o.zone))} km`}</span><span>${t(o.pay)} ✓</span></div>
       <button class="btn y" data-a="r-accept" data-v="${o.id}">${t('acceptJob')}</button></div>`; }).join('') : !active.length ? `<div class="empty">${ic('bike')}${t('noJobs')}</div>` : ''}
   </div></div>`;
 }
 function rJob(id){
   const o = O(id); const s = SELLERS[o.sid]; const rel = RELAYS[o.relay];
   const atSeller = o.status==='assigned';
-  const map = trackMap(o,'rider');
+  const map = o.inter && o.status==='picked' ? interCard(o) : trackMap(o,'rider');
   const c = S.rchats[o.id];
   const chatBtn = c && c.open ? `<button class="btn sec" data-a="rchat-open" data-v="${o.id}">${ic('chat')}${t('buyerChat')}${c.unreadR?` <span class="chip c-y">${c.unreadR}</span>`:''}</button>` : '';
   let body;
-  if(atSeller){
+  if(atSeller && o.handover==='market'){
+    const m = marketRelay(o);
+    body = `<div class="card"><span class="xs mut">${t('goMarket')}</span><div class="seller"><span class="av" style="background:${m.color}">${ic('bag')}</span><div style="flex:1"><b>${esc(m.name)}</b><div class="xs mut">${esc(L(m.addr))} · ${m.hours}</div></div><button class="ib" data-a="call" data-v="relay:${m.id}">${ic('phone')}</button></div></div>
+      <div class="codebox"><b>${t('showCode')}</b><div class="code">${o.pickup.split('').map(d=>`<span>${d}</span>`).join('')}</div><p class="xs">${t('riderCode')}</p></div>${chatBtn}`;
+  } else if(atSeller){
     body = `<div class="card"><span class="xs mut">${t('goSeller')}</span><div class="seller"><span class="av" style="background:${s.color}">${initials(s.name)}</span><div style="flex:1"><b>${s.name}</b><div class="xs mut">${s.zone} · ${S.lang==='fr'?'entrée principale':'main entrance'}</div></div><button class="ib" data-a="call" data-v="${s.id}">${ic('phone')}</button></div></div>
       <div class="codebox"><b>${t('showCode')}</b><div class="code">${o.pickup.split('').map(d=>`<span>${d}</span>`).join('')}</div><p class="xs">${t('waitSellerCode')}</p></div>${chatBtn}`;
   } else if(o.status==='picked' && o.mode==='relay'){
     body = `<div class="card"><span class="xs mut">${t('toRelay')}</span><div class="seller"><span class="av" style="background:${rel.color}">${ic('bag')}</span><div style="flex:1"><b>${esc(rel.name)}</b><div class="xs mut">${esc(L(rel.addr))} · ${rel.hours}</div></div><button class="ib" data-a="call" data-v="relay:${rel.id}">${ic('phone')}</button></div></div>
       <div class="note n-g">${ic('shield')}<span>${t(o.pay)} ✓ · ${t('heldBy')}</span></div>
       ${chatBtn}
-      <p class="xs mut">${t('relayAtShopPaid')}</p>
-      <button class="btn" data-a="r-drop" data-v="${id}">${ic('bag')}${t('dropBtn')}</button>`;
+      ${o.failed ? `<div class="note n-y">${ic('alert')}<span>${t('rerouted')} ${esc(rel.name)}</span></div>` : ''}
+      <div class="card"><div class="field"><label>${t('dropCode')}</label><input class="inp" id="dc-${id}" inputmode="numeric" maxlength="4" placeholder="••••" style="font:800 24px/1 var(--disp);letter-spacing:.3em;text-align:center"></div><p class="xs mut">${t('relayAtShopPaid')}</p>${ui.err===true?`<p class="xs" style="color:var(--red)">${t('wrongCode')}</p>`:''}
+      <button class="btn" data-a="r-drop" data-v="${id}">${ic('bag')}${t('dropBtn')}</button></div>`;
   } else if(o.status==='picked'){
     body = `<div class="card"><span class="xs mut">${t('goBuyer')}</span><div class="seller"><span class="av" style="background:var(--blue)">${initials(o.buyer)}</span><div style="flex:1"><b>${o.buyer}</b><div class="xs mut">${o.zone} · ${esc(o.landmark)}</div></div><button class="ib" data-a="call" data-v="buyer">${ic('phone')}</button></div></div>
       ${chatBtn}
       <div class="note n-g">${ic('shield')}<span>${t(o.pay)} ✓ · ${t('heldBy')}</span></div>
-      <div class="card"><div class="field"><label>${t('enterDelivery')}</label><input class="inp" id="dl-code" inputmode="numeric" maxlength="4" placeholder="••••" style="font:800 24px/1 var(--disp);letter-spacing:.3em;text-align:center" ${S.rider.noData?'disabled':''}></div><p class="xs mut">${t('deliveryHint')}</p>${ui.err?`<p class="xs" style="color:var(--red)">${t('wrongCode')}</p>`:''}
+      <div class="card"><div class="field"><label>${t('enterDelivery')}</label><input class="inp" id="dl-code" inputmode="numeric" maxlength="4" placeholder="••••" style="font:800 24px/1 var(--disp);letter-spacing:.3em;text-align:center" ${S.rider.noData?'disabled':''}></div><p class="xs mut">${t('deliveryHint')}</p>${ui.err===true?`<p class="xs" style="color:var(--red)">${t('wrongCode')}</p>`:''}
+      <button class="btn ${ui.input.photo===id?'':'y'} sm" data-a="photo" data-v="${id}">${ic(ui.input.photo===id?'check':'camera')}${ui.input.photo===id?t('photoDone'):t('photoBtn')}</button>${ui.err==='photo'?`<p class="xs" style="color:var(--red)">${t('photoNeed')}</p>`:''}
       ${S.rider.noData ? `<button class="btn y" data-a="sms-open" data-v="${id}">${ic('chat')}${t('smsFallback')}</button>` : `<button class="btn" data-a="r-deliver" data-v="${id}">${t('confirmDel')}</button>`}</div>
       <div class="toggle"><span><b>${t('noData')}</b><br><span class="xs mut">${t('smsFallback')}</span></span><button class="sw" data-a="nodata" aria-pressed="${S.rider.noData}" aria-label="${t('noData')}"></button></div>
-      <button class="btn red" data-a="refuse-open" data-v="${id}">${t('refusedBtn')}</button>`;
+      <div class="btns"><button class="btn sec" data-a="fail-open" data-v="${id}">${ic('phone')}${t('failBtn')}</button><button class="btn red" data-a="refuse-open" data-v="${id}">${t('refusedBtn')}</button></div>`;
   } else {
     const earned = RANK[o.status]>=6;
     body = `<div class="empty">${ic(earned?'check':'alert')}<h3>${earned?t('delivered'):t('st_'+o.status)}</h3>${earned?`<p><b>${fcfa(o.riderFee)}</b> ${t('earned')}</p>`:''}${c?`<p class="xs">${t('chatClosed')}</p>`:''}<button class="btn sm" data-a="nav" data-v="home">${t('jobs')}</button></div>`;
   }
   return `<div class="body"><div class="ah"><button class="ib" data-a="nav" data-v="home">${ic('back')}</button><h2>${o.id}</h2><span class="chip c-y">${fcfa(o.riderFee)}</span></div><div class="pad">${map}${body}</div></div>`;
+}
+function interCard(o){
+  return `<div class="card" style="border:2px solid var(--blue)"><div class="row sb"><b>${ic('truck')} ${t('klandoTrip')}</b>${interChip()}</div><p class="sm">${sellerCity(o.sid)} → ${cityOf(o.zone)} · ${esc(RELAYS[o.relay].name)}</p><p class="xs mut">${t('dueBy')} ${hmd(o.dueBy||S.clock+48*60)} · ${n1(o.kg||1)} kg</p></div>`;
 }
 function rEarn(){
   const r = S.rider; const mine = S.orders.filter(o=>RANK[o.status]>=6 || o.status==='disputed').slice().reverse();
@@ -912,22 +1089,30 @@ function relayProfile(){
    <button class="btn sec" data-a="logout">${ic('out')}${t('logout')}</button></div></div>`;
 }
 function rlHome(){
+  // One Pickup tab: yellow = drop-offs (parcels coming in, and seller parcels waiting for a rider), green = collections by buyers.
   const id = S.sess.relay; const r = RELAYS[id];
   const mine = S.orders.filter(o=>o.relay===id);
   const incoming = mine.filter(o=>['placed','confirmed','ready','assigned','picked'].includes(o.status));
+  const outgoing = S.orders.filter(o=>o.handover==='market' && o.marketRelay===id && ['ready','assigned'].includes(o.status));
   const held = mine.filter(o=>o.status==='atshop');
-  const done = mine.filter(o=>RANK[o.status]>=7 || o.status==='disputed');
-  const dOrd = demoOrder(); const other = dOrd && dOrd.mode==='relay' && dOrd.relay!==id && RANK[dOrd.status]>0 && RANK[dOrd.status]<7 ? RELAYS[dOrd.relay] : null;
+  const done = mine.filter(o=>RANK[o.status]>=7 || o.status==='disputed' || o.status==='returned');
+  const dOrd = demoOrder(); const live = dOrd && RANK[dOrd.status]>0 && RANK[dOrd.status]<7;
+  const want = !live ? null : (dOrd.handover==='market' && ['ready','assigned'].includes(dOrd.status)) ? dOrd.marketRelay : dOrd.mode==='relay' ? dOrd.relay : null;
+  const other = want && want!==id ? RELAYS[want] : null;
   const sw = other ? `<div class="note n-y">${ic('bell')}<span style="flex:1">${dOrd.id} → <b>${esc(other.name)}</b></span><button class="btn sm" data-a="switch-relay" data-v="${other.id}">${S.lang==='fr'?'Ouvrir cette boutique':'Open this shop'}</button></div>` : '';
-  const row = (o, extra) => { const p=P(o.pid); return `<div class="card"><div class="li" style="border:0;padding:0"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${o.id} · ${esc(o.buyer)}</span><span class="xs mut">${esc(L(p.name))}</span><span><span class="chip ${o.status==='atshop'?'c-y':RANK[o.status]>=7?'c-g':'c-n'}">${t('st_'+o.status)}</span></span></span><span style="text-align:right"><b class="sm" style="color:#B4236F">+${fcfa(o.relayFee)}</b>${o.status==='atshop'||RANK[o.status]<6?`<br><span class="xs mut">${t('heldTillPickup')}</span>`:''}</span></div>${extra||''}</div>`; };
-  return `<div class="body"><div class="ah"><span class="av" style="background:${r.color};width:38px;height:38px">${ic('bag')}</span><h2>${esc(r.name)}<br><span class="xs mut" style="font-family:var(--body);font-weight:500">${r.zone}, ${cityOf(r.zone)} · ${r.hours}</span></h2></div><div class="pad">${sw}
-    <div class="stats"><div class="stat"><span>${t('pendingPickup')}</span><b>${fcfa(held.reduce((a,o)=>a+o.relayFee,0))}</b></div><div class="stat"><span>${t('relayEarn')}</span><b>${fcfa(S.relayEarn[id]||0)}</b></div></div>
-    <div class="note" style="background:#FBE9F2;color:#7a1748">${ic('coins')}<span>${rt('relayFormula')}<br><b>${rt('relayExample')}</b></span></div>
-    <h3 style="font-size:16px">${t('inStore')} (${held.length})</h3>
-    ${held.length ? held.map(o=>row(o, `<div class="field"><label>${t('clientCode')}</label><input class="inp" id="sc-${o.id}" inputmode="numeric" maxlength="4" placeholder="••••" style="font:800 22px/1 var(--disp);letter-spacing:.3em;text-align:center"></div>${ui.err===o.id?`<p class="xs" style="color:var(--red)">${t('wrongCode')}</p>`:''}<button class="btn" data-a="rl-hand" data-v="${o.id}">${t('handBtn')}</button>`)).join('') : `<p class="sm mut">${t('none')}</p>`}
-    <h3 style="font-size:16px">${t('toReceive')} (${incoming.length})</h3>
-    ${incoming.length ? incoming.map(o=>row(o, o.status==='picked' ? `<div class="xs mut"><span class="gps"></span> ${RIDER.name} · <span data-trk-eta="${o.id}"></span></div>` : '')).join('') : `<p class="sm mut">${t('none')}</p>`}
-    ${done.length ? `<h3 style="font-size:16px">${t('handedOver')}</h3>${done.slice().reverse().map(o=>row(o)).join('')}` : ''}
+  const row = (o, extra, col) => { return `<div class="card" style="border-left:5px solid ${col}"><div class="li" style="border:0;padding:0"><span class="th">${photo(P(o.pid).img,L(P(o.pid).name),160)}</span><span class="mid"><span class="nm">${o.id} · ${esc(o.buyer)}</span><span class="xs mut">${esc(oName(o))}</span><span><span class="chip ${o.status==='atshop'?'c-g':RANK[o.status]>=7?'c-g':'c-y'}">${t('st_'+o.status)}</span></span></span><span style="text-align:right"><b class="sm" style="color:#B4236F">${o.relay===id?'+'+fcfa(shopPay(o)):''}</b>${o.relay===id&&(o.status==='atshop'||RANK[o.status]<6)?`<br><span class="xs mut">${t('heldTillPickup')}</span>`:''}</span></div>${extra||''}</div>`; };
+  const Y = '#F2B705', G = 'var(--g)';
+  const keep = o => (o.events.find(e=>e.s==='atshop')?.t ?? S.clock) + (ST().keepDays??5)*1440;
+  return `<div class="body"><div class="ah"><span class="av" style="background:${r.color};width:38px;height:38px">${ic('bag')}</span><h2>${esc(r.name)}<br><span class="xs mut" style="font-family:var(--body);font-weight:500">${r.zone}, ${cityOf(r.zone)} · ${t('openDays')} ${r.hours}</span></h2></div><div class="pad">${sw}
+    <div class="stats"><div class="stat"><span>${t('pendingPickup')}</span><b>${fcfa(held.reduce((a,o)=>a+shopPay(o),0))}</b></div><div class="stat"><span>${t('relayEarn')}</span><b>${fcfa(S.relayEarn[id]||0)}</b></div></div>
+    <div class="note" style="background:#FBE9F2;color:#7a1748">${ic('coins')}<span>${rt('relayFormula')}</span></div>
+    <h3 style="font-size:16px;color:#8a6a00">● ${t('dropOffs')} (${incoming.length + outgoing.length})</h3>
+    ${outgoing.map(o=>row(o, `<p class="xs mut">${t('fromSeller')} · ${SELLERS[o.sid].name} · code 1 ✓</p>${o.status==='assigned'?`<div class="field"><label>${t('riderCode')}</label><input class="inp" id="rc-${o.id}" inputmode="numeric" maxlength="4" placeholder="••••" style="font:800 22px/1 var(--disp);letter-spacing:.3em;text-align:center"></div>${ui.err==='rc'+o.id?`<p class="xs" style="color:var(--red)">${t('wrongCode')}</p>`:''}<button class="btn" data-a="rl-release" data-v="${o.id}">${t('releaseBtn')}</button>`:`<p class="xs mut">${t('findingRider')}</p>`}`, Y)).join('')}
+    ${incoming.map(o=>row(o, o.status==='picked' ? `<div class="xs mut"><span class="gps"></span> ${RIDER.name} · <span data-trk-eta="${o.id}"></span></div><div class="codebox" style="background:#FFF6DC"><b>${t('dropCodeShop')}</b><div class="code">${o.dropCode.split('').map(d=>`<span>${d}</span>`).join('')}</div></div>` : '', Y)).join('')}
+    ${!incoming.length && !outgoing.length ? `<p class="sm mut">${t('none')}</p>` : ''}
+    <h3 style="font-size:16px;color:var(--g)">● ${t('collections')} (${held.length})</h3>
+    ${held.length ? held.map(o=>row(o, `<p class="xs mut">${t('keptUntil')} ${hmd(keep(o))}</p><div class="field"><label>${t('clientCode')}</label><input class="inp" id="sc-${o.id}" inputmode="numeric" maxlength="4" placeholder="••••" style="font:800 22px/1 var(--disp);letter-spacing:.3em;text-align:center"></div>${ui.err===o.id?`<p class="xs" style="color:var(--red)">${t('wrongCode')}</p>`:''}<button class="btn" data-a="rl-hand" data-v="${o.id}">${t('handBtn')}</button><button class="btn sec sm" data-a="rl-sim5" data-v="${o.id}">⏩ ${t('sim5')}</button>`, G)).join('') : `<p class="sm mut">${t('none')}</p>`}
+    ${done.length ? `<h3 style="font-size:16px">${t('handedOver')}</h3>${done.slice().reverse().map(o=>row(o,'', 'var(--line)')).join('')}` : ''}
   </div></div>`;
 }
 
@@ -936,33 +1121,59 @@ function adminApp(){
   const n = S.nav.admin.s;
   const pv = S.apps.filter(a=>a.status==='pending').length + S.products.filter(p=>p.status==='pending').length;
   const pd = S.disputes.filter(d=>d.status==='open').length;
-  const nav = [['overview',t('overview')],['orders',t('aOrders')],['verify',t('aVerify'),pv],['payments',t('aPayments')],['disputes',t('aDisputes'),pd],['live',t('liveMap')],['relays',t('aRelays')],['riders',t('aRiders')],['settings',t('aSettings')]];
-  const views = {overview:aOverview, orders:aOrders, verify:aVerify, payments:aPayments, disputes:aDisputes, live:aLive, relays:aRelays, riders:aRiders, settings:aSettings};
+  const nav = [['overview',t('overview')],['orders',t('aOrders')],['verify',t('aVerify'),pv],['payments',t('aPayments')],['disputes',t('aDisputes'),pd],['merge',t('aMerge'),S.orders.filter(frozen).length],['live',t('liveMap')],['relays',t('aRelays')],['riders',t('aRiders')],['settings',t('aSettings')]];
+  const views = {overview:aOverview, orders:aOrders, verify:aVerify, payments:aPayments, disputes:aDisputes, merge:aMerge, live:aLive, relays:aRelays, riders:aRiders, settings:aSettings};
   return `<div class="admin"><nav class="anav"><div class="brand"><span class="logo">g</span>Grendi Ops</div>${nav.map(([k,l,c])=>`<button data-a="nav" data-v="${k}" aria-current="${n===k}">${l}${c?`<span class="cnt">${c}</span>`:''}</button>`).join('')}
     <div class="who"><span>${t('loggedAs')}</span><b style="color:#fff">ops@grendi.cm</b><div class="lang" style="justify-self:start"><button data-a="lang" data-v="fr" aria-pressed="${S.lang==='fr'}">FR</button><button data-a="lang" data-v="en" aria-pressed="${S.lang==='en'}">EN</button></div><button class="ghost" data-a="logout" style="justify-self:start">${t('logout')}</button></div></nav>
     <div class="acont">${ui.adminFlash?`<div class="note n-g">${ic('check')}<span>${esc(ui.adminFlash)}</span></div>`:''}${views[n]()}</div></div>`;
 }
 function stChip(o){ const r=RANK[o.status]; return `<span class="chip ${r===0||o.status==='disputed'?'c-r':o.status==='completed'?'c-g':'c-y'}">${t('st_'+o.status)}</span>`; }
 function aRelays(){
-  const rows = Object.values(RELAYS).map(r=>{ const held = S.orders.filter(o=>o.relay===r.id && o.status==='atshop').length; return `<tr><td><b>${esc(r.name)}</b><br><span class="xs mut">${esc(r.owner)} · +237 ${r.phone}</span></td><td>${r.zone}, ${cityOf(r.zone)}</td><td>${r.hours}</td><td class="num">${held}</td><td class="num">${fcfa(S.orders.filter(o=>o.relay===r.id && o.status==='atshop').reduce((a,o)=>a+o.relayFee,0))}</td><td class="num">${fcfa(S.relayEarn[r.id]||0)}</td></tr>`; }).join('');
+  const rows = Object.values(RELAYS).map(r=>{ const held = S.orders.filter(o=>o.relay===r.id && o.status==='atshop').length; return `<tr><td><b>${esc(r.name)}</b><br><span class="xs mut">${esc(r.owner)} · +237 ${r.phone}</span></td><td>${r.zone}, ${cityOf(r.zone)}</td><td>${t('openDays')} ${r.hours}</td><td class="num">${held}</td><td class="num">${fcfa(S.orders.filter(o=>o.relay===r.id && o.status==='atshop').reduce((a,o)=>a+shopPay(o),0))}</td><td class="num">${fcfa(S.relayEarn[r.id]||0)}</td></tr>`; }).join('');
   return `<h2>${t('aRelays')}</h2><p class="mut">${rt('relayFormula')}</p><div class="tw"><table><thead><tr><th>${t('relay')}</th><th>${t('zoneL')}</th><th>${t('openH')}</th><th class="num">${t('heldNow')}</th><th class="num">${t('pendingPickup')}</th><th class="num">${t('relayEarn')}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+function grendiMoney(){
+  const commission = S.orders.filter(o=>o.status==='completed').reduce((a,o)=>a+(o.commission ?? commissionOf(o.price)),0);
+  const protect = S.orders.filter(o=>RANK[o.status]>0 || o.status==='returned').reduce((a,o)=>a+(o.protect||0),0);
+  const boosts = (S.boosts||[]).reduce((a,b)=>a+b.amount,0);
+  const merge = S.orders.reduce((a,o)=>a+(o.mergeGain||0),0);
+  return {commission, protect, boosts, merge, total: commission+protect+boosts+merge};
 }
 function aOverview(){
   const today = S.orders; const gmv = today.reduce((a,o)=>a+(RANK[o.status]>0?o.price:0),0);
   const held = today.filter(o=>RANK[o.status]>0&&o.status!=='completed').reduce((a,o)=>a+tot(o),0);
-  const awaiting = today.filter(o=>o.status==='delivered'||o.status==='atshop').length;
-  const fin = today.filter(o=>o.events.some(e=>e.s==='delivered')); const avg = fin.length ? fin.reduce((a,o)=>a+(o.events.find(e=>e.s==='delivered').t-o.events[0].t),0)/fin.length : 0;
+  const late = today.filter(o=>o.dueBy && RANK[o.status]>0 && RANK[o.status]<7 && S.clock>o.dueBy).length;
+  const g = grendiMoney();
   const feed = today.flatMap(o=>o.events.map(e=>({o,e}))).sort((a,b)=>b.e.t-a.e.t).slice(0,8);
-  return `<h2>${t('overview')}</h2><div class="kpis">
-    <div class="kpi"><span>${t('ordersToday')}</span><b>${today.length}</b></div><div class="kpi"><span>${t('gmv')}</span><b>${fcfa(gmv)}</b></div><div class="kpi"><span>${t('escrowHeld')}</span><b>${fcfa(held)}</b></div>
-    <div class="kpi"><span>${t('kpiAwait')}</span><b>${awaiting}</b></div><div class="kpi"><span>${t('avgTime')}</span><b>${dur(avg)}</b></div><div class="kpi"><span>${t('openDisputes')}</span><b>${S.disputes.filter(d=>d.status==='open').length}</b></div>
-    <div class="kpi"><span>${t('boostRev')}</span><b>${fcfa((S.boosts||[]).reduce((a,b)=>a+b.amount,0))}</b></div></div>
+  const k = (l,v,st='') => `<div class="kpi"><span>${l}</span><b style="${st}">${v}</b></div>`;
+  return `<div class="row sb"><h2>${t('overview')}</h2><button class="btn sm" data-a="export">${ic('download')}${t('exportX')}</button></div><div class="kpis">
+    ${k(t('ordersToday'), today.length)}${k(t('gmv'), fcfa(gmv))}${k(t('escrowHeld'), fcfa(held))}
+    ${k(t('kGrendi'), fcfa(g.total), 'color:var(--g)')}${k(t('kCommission'), fcfa(g.commission))}${k(t('kProtect'), fcfa(g.protect))}
+    ${k(t('boostRev'), fcfa(g.boosts))}${k(t('kLate'), late, late?'color:var(--red)':'')}${k(t('openDisputes'), S.disputes.filter(d=>d.status==='open').length)}
+    ${k(t('kRiders'), (S.rider.online?1:0)+6)}${k(t('kUsers'), '1 248')}${k(t('kpiAwait'), today.filter(o=>o.status==='delivered'||o.status==='atshop').length)}</div>
+    <p class="xs mut">${t('sellerFreeA')}</p>
     <h3>${t('liveFeed')}</h3><div class="tw"><table><thead><tr><th>${t('time')}</th><th>${t('order')}</th><th>${t('status')}</th><th>${t('sellerL')}</th><th class="num">${t('amount')}</th></tr></thead><tbody>
     ${feed.map(({o,e})=>`<tr><td>${hmd(e.t)}</td><td><b>${o.id}</b>${o.demo?' <span class="chip c-b">demo</span>':''}</td><td>${t('st_'+e.s)}</td><td>${SELLERS[o.sid].name}</td><td class="num">${fcfa(tot(o))}</td></tr>`).join('')}</tbody></table></div>`;
 }
+function aMerge(){
+  const wait = S.orders.filter(o=>o.mode==='relay' && !o.urgent && (frozen(o) || o.merged));
+  const groups = {}; wait.forEach(o=>{ (groups[o.relay] = groups[o.relay] || []).push(o); });
+  const cards = Object.entries(groups).map(([rid, os])=>{ const r = RELAYS[rid]; const fz = os.filter(frozen); const fees = fz.reduce((a,o)=>a+o.fee,0), one = fz.length ? Math.max(...fz.map(o=>o.fee)) : 0;
+    return `<div class="card" style="max-width:640px"><div class="row sb"><b>${esc(r.name)} · ${r.zone}, ${cityOf(r.zone)}</b><span class="chip c-b">${t('autoGroup')}</span></div>
+      <div class="tw"><table><thead><tr><th>${t('order')}</th><th>${t('buyerL')}</th><th>${t('sellerL')}</th><th class="num">${t('delivery')}</th><th>${t('freezeLeft')}</th></tr></thead><tbody>${os.map(o=>`<tr><td><b>${o.id}</b></td><td>${esc(o.buyer)}</td><td>${SELLERS[o.sid].name}</td><td class="num">${fcfa(o.fee)}</td><td>${frozen(o)?hmd(o.frozenUntil):`<span class="chip c-g">${t('merged')}</span>`}</td></tr>`).join('')}</tbody></table></div>
+      ${fz.length ? `<p class="sm">${t('mergeGain')} : <b>${fcfa(fees-one)}</b> (${fz.length} × ${t('delivery')} − 1 × ${fcfa(one)})</p><button class="btn sm" data-a="unfreeze" data-v="${fz.map(o=>o.id).join(',')}">${t('forceUnf')}</button>` : ''}</div>`; }).join('');
+  return `<h2>${t('aMerge')}</h2><p class="mut">${t('mergeS').replace('{h}', ST().freezeH ?? 38)}</p>${cards || `<p class="mut">${t('noMerge')}</p>`}`;
+}
+function exportCsv(){
+  const rows = [['order','date','buyer','seller','items','item_price','delivery','pickup_shop_fee','protection','total','commission','to_seller','to_rider','status']];
+  S.orders.forEach(o=>rows.push([o.id, hmd(o.events[0].t), o.buyer, SELLERS[o.sid].name, oName(o), o.price, o.fee, o.relayFee||0, o.protect||0, tot(o), o.commission ?? commissionOf(o.price), net(o), o.riderFee, o.status]));
+  const csv = '﻿' + rows.map(r=>r.map(x=>`"${String(x).replace(/"/g,'""')}"`).join(';')).join('\r\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv;charset=utf-8'})); a.download = 'grendi-export-2026-12.csv'; document.body.appendChild(a); a.click(); a.remove();
+  ui.adminFlash = `${t('exported')} grendi-export-2026-12.csv`; save(); render();
+}
 function aOrders(){
   return `<h2>${t('aOrders')}</h2><div class="tw"><table><thead><tr><th>${t('order')}</th><th>${t('item')}</th><th>${t('buyerL')}</th><th>${t('sellerL')}</th><th>${t('deliveryMode')}</th><th>${t('status')}</th><th class="num">${t('amount')}</th></tr></thead><tbody>
-  ${S.orders.slice().reverse().map(o=>`<tr><td><b>${o.id}</b><br><span class="xs mut">${hmd(o.events[0].t)}</span></td><td>${esc(L(P(o.pid).name))}</td><td>${esc(o.buyer)}<br><span class="xs mut">${o.zone}, ${cityOf(o.zone)}</span></td><td>${SELLERS[o.sid].name}</td><td>${o.mode==='relay'?esc(RELAYS[o.relay].name):t('homeDel')}</td><td>${stChip(o)}</td><td class="num">${fcfa(tot(o))}</td></tr>`).join('')}</tbody></table></div>`;
+  ${S.orders.slice().reverse().map(o=>`<tr><td><b>${o.id}</b><br><span class="xs mut">${hmd(o.events[0].t)}</span></td><td>${esc(oName(o))}${o.urgent?' <span class="chip c-y">'+t('urgentL')+'</span>':''}${o.inter?' '+interChip():''}</td><td>${esc(o.buyer)}<br><span class="xs mut">${o.zone}, ${cityOf(o.zone)}</span></td><td>${SELLERS[o.sid].name}</td><td>${o.mode==='relay'?esc(RELAYS[o.relay].name):t('homeDel')}</td><td>${stChip(o)}</td><td class="num">${fcfa(tot(o))}</td></tr>`).join('')}</tbody></table></div>`;
 }
 function aVerify(){
   const apps = S.apps.map(a=>`<div class="card"><div class="row sb"><span class="chip ${a.type==='seller'?'c-a':'c-g'}">${t(a.type==='seller'?'sellerApp':'riderApp')}</span><span class="xs mut">${hm(a.t)}</span></div><b style="font-size:16px">${esc(a.name)}</b><span class="sm mut">${esc(a.owner)} · ${a.zone}</span>
@@ -974,35 +1185,34 @@ function aVerify(){
 function aPayments(){
   const rows = S.orders.slice().reverse().map(o=>{ const st=o.status; const state = st==='completed'?['released','c-g'] : (st==='refunded'||st==='refused'||st==='cancelled')?['refunded','c-r'] : st==='disputed'?['frozenSt','c-r'] : (st==='delivered'||st==='atshop')?['awaiting','c-y'] : ['held','c-y'];
     const paid = st==='completed'; const riderPaid = RANK[st]>=6 || st==='disputed';
-    return `<tr><td><b>${o.id}</b></td><td>${t(o.pay)}</td><td class="num">${fcfa(tot(o))}</td><td><span class="chip ${state[1]}">${t(state[0])}</span></td><td class="num">${paid?fcfa(o.price):'—'}</td><td class="num">${riderPaid?fcfa(o.riderFee):'—'}</td><td class="num">${o.mode==='relay' ? (RANK[st]>=7 || st==='disputed' ? fcfa(o.relayFee) : (RANK[st]>0 ? `<span class="mut">${fcfa(o.relayFee)}<br><span class="xs">${t('heldTillPickup')}</span></span>` : '—')) : '—'}</td></tr>`; }).join('');
+    return `<tr><td><b>${o.id}</b></td><td>${t(o.pay)}</td><td class="num">${fcfa(tot(o))}</td><td><span class="chip ${state[1]}">${t(state[0])}</span></td><td class="num">${paid?fcfa(net(o)):'—'}</td><td class="num">${paid?fcfa(o.commission ?? commissionOf(o.price)):'—'}</td><td class="num">${RANK[st]>0||st==='returned'?fcfa(o.protect||0):'—'}</td><td class="num">${riderPaid?fcfa(o.riderFee):'—'}</td><td class="num">${o.mode==='relay' ? (RANK[st]>=7 || st==='disputed' ? fcfa(shopPay(o)) : (RANK[st]>0 ? `<span class="mut">${fcfa(shopPay(o))}<br><span class="xs">${t('heldTillPickup')}</span></span>` : '—')) : '—'}</td></tr>`; }).join('');
   const bRows = (S.boosts||[]).slice().reverse().map(b=>`<tr><td>${hmd(b.t)}</td><td>${SELLERS[b.sid].name}</td><td>${esc(L(P(b.pid)?.name)||b.pid)}</td><td>${b.days===1?t('day1'):b.days+' '+t('days')}</td><td>${t(b.pay)}</td><td class="num">${fcfa(b.amount)}</td></tr>`).join('');
-  return `<h2>${t('ledger')}</h2><p class="mut">${t('lg1')}. ${t('sellerFreeA')}</p><div class="tw"><table><thead><tr><th>${t('order')}</th><th>${t('payWith')}</th><th class="num">${t('amount')}</th><th>${t('status')}</th><th class="num">${t('toSeller')}</th><th class="num">${t('toRider')}</th><th class="num">${t('toRelayL')}</th></tr></thead><tbody>${rows}</tbody></table></div>
+  return `<h2>${t('ledger')}</h2><p class="mut">${t('lg1')}. ${t('sellerFreeA')}</p><div class="tw"><table><thead><tr><th>${t('order')}</th><th>${t('payWith')}</th><th class="num">${t('amount')}</th><th>${t('status')}</th><th class="num">${t('toSeller')}</th><th class="num">${t('commissionL')}</th><th class="num">${t('protectCol')}</th><th class="num">${t('toRider')}</th><th class="num">${t('toRelayL')}</th></tr></thead><tbody>${rows}</tbody></table></div>
     <h3>${t('boostsL')}</h3><div class="tw"><table><thead><tr><th>${t('time')}</th><th>${t('sellerL')}</th><th>${t('item')}</th><th>${t('duration')}</th><th>${t('payWith')}</th><th class="num">${t('amount')}</th></tr></thead><tbody>${bRows || `<tr><td colspan="6" class="mut">${t('none')}</td></tr>`}</tbody></table></div>`;
 }
 function aDisputes(){
   return `<h2>${t('aDisputes')}</h2>${S.disputes.map(d=>{ const o=O(d.oid); const p=P(o.pid); return `<div class="card" style="max-width:640px"><div class="row sb"><b>${t('dispute')} · ${o.id}</b>${d.status==='open'?`<span class="chip c-r">${t('st_disputed')}</span>`:`<span class="chip c-g">${t('resolved')} · ${t(d.result)}</span>`}</div>
     <div class="li" style="border:0;padding:0"><span class="th">${photo(p.img,L(p.name),160)}</span><span class="mid"><span class="nm">${esc(L(p.name))}</span><span class="xs mut">${o.buyer} ↔ ${SELLERS[o.sid].name} · ${fcfa(tot(o))}</span></span></div>
-    <div class="kv"><span>${t('claim')}</span><span>${t(d.reason)}</span></div><p class="sm" style="font-style:italic">${esc(L(d.claim))}</p><div class="field"><label>${t('evidence')}</label><div class="docs">${Array.from({length:d.photos??2},(_, i)=>`<span class="doc">Photo ${i+1}</span>`).join('')}<span class="doc">Chat</span><span class="doc">${S.lang==='fr'?'Annonce':'Listing'}</span></div></div><div class="note n-r">${ic('shield')}<span>${t('frozenSt')} : <b>${fcfa(o.price)}</b></span></div>
+    <div class="kv"><span>${t('claim')}</span><span>${t(d.reason)}</span></div><p class="sm" style="font-style:italic">${esc(L(d.claim))}</p><div class="field"><label>${t('evidence')}</label><div class="docs">${Array.from({length:d.photos??2},(_, i)=>`<span class="doc">Photo ${i+1}</span>`).join('')}<span class="doc">Chat</span><span class="doc">${S.lang==='fr'?'Annonce':'Listing'}</span></div></div><div class="note n-r">${ic('shield')}<span>${t('frozenSt')} : <b>${fcfa(net(o))}</b></span></div><p class="xs mut">${t('returnsNote')}</p>
     ${d.status==='open'?`<div class="btns"><button class="btn sec sm" data-a="disp" data-v="${d.id}" data-k="released">${t('releaseSeller')}</button><button class="btn sm" data-a="disp" data-v="${d.id}" data-k="refunded">${t('refundBuyer')}</button></div>`:''}</div>`; }).join('')}`;
 }
 function aRiders(){
   const busy = S.orders.some(o=>o.status==='assigned'||o.status==='picked');
-  const rs = [[RIDER.name,'Akwa → Bonamoussadi',RIDER.rating,S.rider.online?(busy?'busy':'online'):'offline'],['Didier Mbappé','Deïdo',4.8,'online'],['Clovis Etoundi','Makepe',4.6,'online'],['Rodrigue Nkoulou','Bonabéri',4.9,'busy'],['Hervé Kamdem','Logbaba',4.7,'online'],['Blaise Owono','Mokolo, Yaoundé',4.8,'online'],['Yves Mbarga','Bastos, Yaoundé',4.6,'busy']];
-  return `<h2>${t('aRiders')}</h2><div class="tw"><table><thead><tr><th>${t('rider')}</th><th>${t('zoneL')}</th><th>${t('rating')}</th><th>${t('state')}</th></tr></thead><tbody>${rs.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>★ ${r[2]}</td><td><span class="chip ${r[3]==='online'?'c-g':r[3]==='busy'?'c-y':'c-n'}">${t(r[3])}</span></td></tr>`).join('')}</tbody></table></div>`;
+  const rs = [[RIDER.name,S.rider.city,RIDER.rating,S.rider.online?(busy?'busy':'online'):'offline',S.rider.vehicle||'moto'],['Didier Mbappé','Deïdo',4.8,'online','moto'],['Clovis Etoundi','Makepe',4.6,'online','taxi'],['Rodrigue Nkoulou','Bonabéri',4.9,'busy','car'],['Hervé Kamdem','Logbaba',4.7,'online','moto'],['Blaise Owono','Mokolo, Yaoundé',4.8,'online','moto'],['Yves Mbarga','Bastos, Yaoundé',4.6,'busy','klando'],['Paul Ateba','Douala ↔ Yaoundé',4.7,'online','klando']];
+  return `<h2>${t('aRiders')}</h2><p class="mut">${t('allSee')}</p><div class="tw"><table><thead><tr><th>${t('rider')}</th><th>${t('vehicle')}</th><th>${t('zoneL')}</th><th>${t('rating')}</th><th>${t('state')}</th></tr></thead><tbody>${rs.map(r=>`<tr><td><b>${r[0]}</b></td><td>${t(r[4])}</td><td>${r[1]}</td><td>★ ${r[2]}</td><td><span class="chip ${r[3]==='online'?'c-g':r[3]==='busy'?'c-y':'c-n'}">${t(r[3])}</span></td></tr>`).join('')}</tbody></table></div>`;
 }
 function aSettings(){
   const s = S.settings;
-  const feeRows = c => CITIES[c].zones.map(z=>`<tr><td>${z}</td><td class="num"><input class="inp" id="fee-${z}" inputmode="numeric" value="${s.fees[z]}" data-a="fee" data-k="${z}" style="width:96px;text-align:right"></td><td class="num"><input class="inp" id="sfee-${z}" inputmode="numeric" value="${sfee(z)}" data-a="sfee" data-k="${z}" style="width:96px;text-align:right"></td></tr>`).join('');
-  return `<h2>${t('aSettings')}</h2><p class="mut">${t('settingsNote')}</p><div class="card" style="max-width:640px">
-    <p class="sm mut">${t('sellerFreeA')}</p>
-    ${BOOST_DAYS.map(d=>`<div class="set"><b>${t('boostPrice')} · ${d===1?t('day1'):d+' '+t('days')}</b><input class="inp" id="set-boost${d}" inputmode="numeric" value="${boostPrice(d)}" data-a="set" data-k="boost${d}"></div>`).join('')}
-    <div class="set"><b>${t('confirmWin')}</b><input class="inp" id="set-confirmH" inputmode="numeric" value="${s.confirmH}" data-a="set" data-k="confirmH"></div>
-    <div class="set"><b>${t('validWin')}</b><input class="inp" id="set-validH" inputmode="numeric" value="${s.validH}" data-a="set" data-k="validH"></div>
-    <div class="set"><b>${t('relayBase')}</b><input class="inp" id="set-relayBase" inputmode="numeric" value="${s.relayBase}" data-a="set" data-k="relayBase"></div>
-    <div class="set"><b>${t('relayPct')}</b><input class="inp" id="set-relayPct" inputmode="decimal" value="${s.relayPct}" data-a="set" data-k="relayPct"></div>
-    <p class="sm mut" data-relay-ex>${rt('relayExample')}</p></div>
-    <h3>${t('deliveryFees')}</h3><p class="mut sm">${rt('relayFormula')}</p>
-    ${Object.keys(CITIES).map(c=>`<div class="tw" style="max-width:640px"><table style="min-width:420px"><thead><tr><th>${c}</th><th class="num">${t('homeFeeL')}</th><th class="num">${t('pickupDelL')}</th></tr></thead><tbody>${feeRows(c)}</tbody></table></div>`).join('')}`;
+  const row = (k, lab) => `<div class="set"><b>${lab}</b><input class="inp" id="set-${k}" inputmode="numeric" value="${s[k] ?? ''}" data-a="set" data-k="${k}"></div>`;
+  const team = [['Admin 1','admin1@grendi.cm','full'],['Admin 2','admin2@grendi.cm','full'],['Ops 1','ops1@grendi.cm','limited'],['Ops 2','ops2@grendi.cm','limited'],['Ops 3','ops3@grendi.cm','limited']];
+  return `<h2>${t('aSettings')}</h2><p class="mut">${t('settingsNote')}</p>
+    <h3>${t('feeRules')}</h3><div class="card" style="max-width:640px">
+    ${row('commissionPct', t('setCommission'))}${row('protect', t('setProtect'))}${row('perKm', t('setPerKm'))}${row('minFee', t('setMin'))}${row('urgent', t('setUrgent'))}
+    ${row('inter1', t('setInter1'))}${row('inter2', t('setInter2'))}${row('relayFee', t('setRelay'))}${row('keepDays', t('setKeep'))}${row('freezeH', t('setFreeze'))}${row('referral', t('setRef'))}
+    ${BOOST_DAYS.map(d=>row('boost'+d, `${t('boostPrice')} · ${d===1?t('day1'):d+' '+t('days')}`)).join('')}
+    ${row('confirmH', t('confirmWin'))}${row('validH', t('validWin'))}
+    <p class="sm mut">${t('sellerFreeA')}</p></div>
+    <h3>${t('team')}</h3><div class="tw" style="max-width:640px"><table><tbody>${team.map(m=>`<tr><td><b>${m[0]}</b><br><span class="xs mut">${m[1]}</span></td><td><span class="chip ${m[2]==='full'?'c-g':'c-n'}">${t(m[2]==='full'?'fullAccess':'limited')}</span>${m[2]==='full'?'':`<br><span class="xs mut">${t('limitedS')}</span>`}</td></tr>`).join('')}</tbody></table></div>`;
 }
 /* ================= live tracking ================= */
 const NODES = {'Bonabéri':[42,72],'Pont':[98,100],'Akwa':[152,112],'Bonapriso':[126,170],'Deïdo':[176,58],'Bépanda':[232,84],'Makepe':[274,106],'Bonamoussadi':[306,40],'Ndokotti':[236,150],'Logbaba':[308,182],
@@ -1030,7 +1240,7 @@ function startTrip(o, phase){
   const dest = o.mode==='relay' ? RELAYS[o.relay].zone : o.zone;
   let from, to;
   if(phase==='toSeller'){ to = sz; from = CITIES[city].zones.filter(z=>z!==sz && z!==dest).sort((a,b)=>Math.abs(route(a,sz).length-3)-Math.abs(route(b,sz).length-3))[0]; }
-  else { from = sz; to = dest; }
+  else { from = o.failed ? o.zone : sz; to = dest; }
   let path = route(from,to);
   if(path.length<2){ const nb = EDGES.find(e=>e.includes(from)); const n = nb[0]===from?nb[1]:nb[0]; path = [from, n, to]; }
   o.trk = {phase, path, t0:Date.now(), dur:TRIP[phase], min: phase==='toSeller'?STEP_MIN.picked:(o.mode==='relay'?STEP_MIN.atshop:STEP_MIN.delivered), arrived:false};
@@ -1156,12 +1366,18 @@ function act(a, el){
   case 'rider-city': S.rider.city = v; break;
   case 'live-city': ui.input.liveCity = v; break;
   case 'switch-relay': S.sess.relay = v; S.login.relay.acct = v; break;
-  case 'r-drop': { const o=O(v); advance(STEP_MIN.atshop); setOrder(o,'atshop'); riderPaid(o); closeChat(o); ui.toast = {text: (S.lang==='fr'?`Dépôt enregistré. ${fcfa(o.riderFee)} versés sur votre MoMo.`:`Drop recorded. ${fcfa(o.riderFee)} paid to your MoMo.`)};
+  case 'r-drop': { const o=O(v); const c = (document.getElementById('dc-'+v)?.value||'').trim(); if(c!==o.dropCode){ ui.err=true; break; } advance(STEP_MIN.atshop); setOrder(o,'atshop'); riderPaid(o); closeChat(o); ui.toast = {text: (S.lang==='fr'?`Dépôt enregistré. ${fcfa(o.riderFee)} versés sur votre MoMo.`:`Drop recorded. ${fcfa(o.riderFee)} paid to your MoMo.`)};
     notify('buyer', S.lang==='fr'?`Votre colis ${o.id} est chez ${RELAYS[o.relay].name} (${L(RELAYS[o.relay].addr)}). Code de retrait : ${o.shopCode}. Ouvert ${RELAYS[o.relay].hours}.`:`Your parcel ${o.id} is at ${RELAYS[o.relay].name} (${L(RELAYS[o.relay].addr)}). Pickup code: ${o.shopCode}. Open ${RELAYS[o.relay].hours}.`, 'sms');
     notify('relay', `${t('newParcel')} ${o.id} · ${o.buyer}`); notify('seller', `${o.id} · ${t('st_atshop')}`); break; }
   case 'rl-hand': { const o=O(v); const c = document.getElementById('sc-'+v).value.trim(); if(c!==o.shopCode){ ui.err=v; break; } advance(STEP_MIN.collect); setOrder(o,'delivered'); o.deliveredAt = S.clock;
-    S.relayEarn[o.relay] = (S.relayEarn[o.relay]||0) + o.relayFee; ui.toast = {text:`${t('relayHanded')} +${fcfa(o.relayFee)}`};
+    S.relayEarn[o.relay] = (S.relayEarn[o.relay]||0) + shopPay(o); ui.toast = {text:`${t('relayHanded')} +${fcfa(shopPay(o))}`};
     notify('buyer', S.lang==='fr'?`Colis ${o.id} retiré. Validez la commande ou signalez un problème sous ${S.settings.validH} h.`:`Parcel ${o.id} collected. Validate the order or report an issue within ${S.settings.validH} h.`); notify('seller', `${o.id} · ${t('st_delivered')}`); break; }
+  case 'rl-sim5': { const o=O(v); S.clock = Math.max(S.clock, (o.events.find(e=>e.s==='atshop')?.t ?? S.clock) + (ST().keepDays??5)*1440); setOrder(o,'returned');
+    notify('buyer', `${o.id} · ${t('returnedS')} ${fcfa(o.price)}`, 'sms'); notify('seller', `${o.id} · ${t('st_returned')}`); notify('admin', `${o.id} · ${t('st_returned')}`); ui.toast = {text:t('returnedS')}; break; }
+  case 'unfreeze': { const ids = v.split(','); let fees = 0; ids.forEach(id=>{ const o=O(id); o.frozenUntil = 0; fees += o.fee; setOrder(o,'ready'); o.merged = ids.length>1; });
+    const one = Math.max(...ids.map(id=>O(id).fee)); ids.forEach(id=>{ O(id).riderFee = id===ids[0] ? one : 0; O(id).mergeGain = id===ids[0] ? fees - one : 0; });
+    ui.adminFlash = `${t('merged')} · ${ids.join(' + ')} · ${t('mergeGain')} : ${fcfa(fees-one)}`; break; }
+  case 'export': exportCsv(); return;
   case 'nav': go(role, {s:v}); ui.listing = role==='seller'&&v==='add' ? ui.listing : ui.listing; if(role==='admin'){ ui.adminFlash=null; } break;
   case 'go': go(role, {s:el.dataset.s, id:v}); ui.overlay=null; break;
   case 'back': { const n=S.nav[role]; if(n.s==='checkout') go(role,{s:'product',id:n.id}); else if(n.s==='chat') go(role, n.from || {s:'chats'}); else go(role,{s: role==='buyer'?'home':'dash'}); break; }
@@ -1183,13 +1399,19 @@ function act(a, el){
     if(a==='offer-acc'){ S.deals[v] = m.amount; addMsg(v,'sys',{type:'sys', text:{fr:`Prix convenu : ${fcfa(m.amount)}. L’acheteur peut payer.`, en:`Agreed price: ${fcfa(m.amount)}. The buyer can now pay.`}}); }
     const other = role==='seller'?'buyer':'seller'; notify(other, (a==='offer-acc'?(S.lang==='fr'?'Offre acceptée : ':'Offer accepted: '):(S.lang==='fr'?'Offre refusée : ':'Offer declined: '))+fcfa(m.amount)); break; }
   case 'offer-ctr': { const m = S.chats[v].msgs[+el.dataset.i]; const amt = num(document.getElementById('ctr-'+el.dataset.i).value) || Math.round((m.amount+P(S.chats[v].pid).price)/2/500)*500; m.status='declined'; addMsg(v,'seller',{type:'offer', amount:amt, status:'pending', counter:true}); advance(3); notify('buyer',(S.lang==='fr'?'Contre-offre : ':'Counter-offer: ')+fcfa(amt)); break; }
-  case 'checkout': go('buyer',{s:'checkout', id:v}); break;
+  case 'checkout': case 'buy-now': { const p=P(v); S.basket = {sid:p.sid, items:[{pid:v, size:ui.input.size||p.sizes[0]}]}; ui.input = {}; go('buyer',{s:'checkout'}); break; }
+  case 'basket-add': { const p=P(v); const b = S.basket || (S.basket={sid:null,items:[]});
+    if(b.items.length && b.sid!==p.sid){ ui.overlay = {type:'swap', pid:v, size:ui.input.size||p.sizes[0]}; break; }
+    b.sid = p.sid; if(!b.items.some(x=>x.pid===v)) b.items.push({pid:v, size:ui.input.size||p.sizes[0]}); ui.toast = {text:t('addedBasket')+' · '+t('oneSeller')}; break; }
+  case 'basket-swap': { const o=ui.overlay; S.basket = {sid:P(o.pid).sid, items:[{pid:o.pid, size:o.size}]}; ui.overlay=null; ui.toast = {text:t('addedBasket')}; break; }
+  case 'basket-rm': { S.basket.items.splice(+v,1); if(!S.basket.items.length) S.basket.sid=null; break; }
+  case 'urgent': ui.input.urgent = !ui.input.urgent; captureCheckout(); break;
+  case 'hand': ui.input.hand = v; break;
   case 'zone': return;
   case 'pay': ui.input.pay = v; captureCheckout(); break;
-  case 'pay-go': { captureCheckout(); ui.input.relay = el.dataset.relay; const pay = ui.input.pay||'momo'; const mode = ui.input.mode||'home';
-    const p=P(v); const price = S.deals[`${v}|Aïcha`]||p.price; const z = mode==='relay' ? RELAYS[ui.input.relay].zone : (ui.input.zone||S.bzone); ui.pin=''; ui.overlay = {type:'momo', pay, amount: mode==='relay' ? price+sfee(z)+shopFee(price) : price+fee(z), pid:v}; break; }
+  case 'pay-go': { captureCheckout(); ui.input.relay = el.dataset.relay; const q = quote(); ui.pin=''; ui.overlay = {type:'momo', pay:ui.input.pay||'momo', amount:q.total}; break; }
   case 'pin': if(v==='⌫') ui.pin = ui.pin.slice(0,-1); else if(ui.pin.length<4) ui.pin += v; break;
-  case 'pay-confirm': if(ui.overlay.boost) applyBoost(ui.overlay.boost); else placeOrder(ui.overlay.pid); break;
+  case 'pay-confirm': if(ui.overlay.boost) applyBoost(ui.overlay.boost); else placeOrder(); break;
   case 'boost-open': ui.overlay = {type:'boost', pid:v, days:3, pay:'momo'}; break;
   case 'boost-days': ui.overlay.days = +v; break;
   case 'boost-pay': ui.overlay.pay = v; break;
@@ -1199,13 +1421,16 @@ function act(a, el){
   case 'rate-send': { const o=O(v); const tx = (document.getElementById('rev-text')?.value||'').trim(); S.reviews.push({sid:o.sid, oid:o.id, author:'Aïcha M.', stars:ui.input.stars, text:{fr:tx||'—', en:tx||'—'}, t:S.clock}); S.rated[v]=ui.input.stars; ui.input.stars = 0; ui.input.revText='';
     notify('seller', (S.lang==='fr'?'Nouvel avis : ':'New review: ')+stars(S.rated[v])+(tx?' « '+tx.slice(0,60)+' »':'')); break; }
   // seller
-  case 's-confirm': { const o=O(v); advance(STEP_MIN.confirmed); setOrder(o,'confirmed'); notify('buyer', (S.lang==='fr'?`${SELLERS[o.sid].name} a confirmé votre commande ${o.id}.`:`${SELLERS[o.sid].name} confirmed your order ${o.id}.`), 'sms'); break; }
-  case 's-decline': { const o=O(v); advance(10); setOrder(o,'cancelled'); P(o.pid).status='live'; notify('buyer', S.lang==='fr'?`Commande ${o.id} annulée. ${fcfa(tot(o))} remboursés sur votre compte.`:`Order ${o.id} cancelled. ${fcfa(tot(o))} refunded to your account.`, 'sms'); break; }
-  case 's-ready': { const o=O(v); advance(STEP_MIN.ready); setOrder(o,'ready'); notify('rider', (S.lang==='fr'?'Nouvelle course : ':'New job: ')+`${SELLERS[o.sid].zone} → ${o.zone} · ${fcfa(o.fee)}`); break; }
-  case 's-pickup': { const o=O(v); const c = document.getElementById('pk-code').value.trim(); if(c!==o.pickup){ ui.err=true; break; } advance(STEP_MIN.picked); setOrder(o,'picked'); startTrip(o,'toBuyer');
+  case 's-confirm': { const o=O(v); advance(STEP_MIN.confirmed); setOrder(o,'confirmed'); o.dueBy = S.clock + (o.urgent ? 180 : o.inter ? 72*60 : 48*60); ui.input.hand = 'door'; notify('buyer', (S.lang==='fr'?`${SELLERS[o.sid].name} a confirmé votre commande ${o.id}.`:`${SELLERS[o.sid].name} confirmed your order ${o.id}.`), 'sms'); break; }
+  case 's-decline': { const o=O(v); advance(10); setOrder(o,'cancelled'); (o.items||[{pid:o.pid}]).forEach(x=>{ const p=P(x.pid); if(!p.lot) p.status='live'; }); notify('buyer', S.lang==='fr'?`Commande ${o.id} annulée. ${fcfa(tot(o))} remboursés sur votre compte.`:`Order ${o.id} cancelled. ${fcfa(tot(o))} refunded to your account.`, 'sms'); break; }
+  case 's-ready': { const o=O(v); advance(STEP_MIN.ready); o.handover = ui.input.hand || 'door';
+    if(o.handover==='market'){ o.marketRelay = marketRelay(o).id; o.marketCode = code4(); ui.toast = {text:`${t('marketCode')} ${marketRelay(o).name} · ${o.marketCode}`}; }
+    setOrder(o,'ready'); notify('rider', (S.lang==='fr'?'Nouvelle course : ':'New job: ')+`${SELLERS[o.sid].zone} → ${o.zone} · ${fcfa(o.fee)}`); break; }
+  case 's-pickup': case 'rl-release': { const o=O(v); const c = document.getElementById(a==='rl-release'?'rc-'+v:'pk-code').value.trim(); if(c!==o.pickup){ ui.err = a==='rl-release' ? 'rc'+v : true; break; } advance(STEP_MIN.picked); setOrder(o,'picked'); if(!o.inter) startTrip(o,'toBuyer');
+    if(a==='rl-release'){ ui.toast = {text:t('handed')}; notify('seller', `${o.id} · ${t('handed')}`); }
     notify('buyer', S.lang==='fr'?`Votre colis ${o.id} est en route. Code de livraison : ${o.code}. Ne le donnez qu’après avoir vérifié l’article. Suivi : grendi.cm/t/${o.id.replace('GR-','')}`:`Your parcel ${o.id} is on its way. Delivery code: ${o.code}. Only give it after checking the item. Track: grendi.cm/t/${o.id.replace('GR-','')}`, 'sms'); notify('rider', S.lang==='fr'?'Colis récupéré. Direction le client.':'Parcel collected. Head to the buyer.'); break; }
   case 'edit-open': ui.overlay = {type:'edit', pid:v}; break;
-  case 'edit-save': { const p=P(v); const np = num(document.getElementById('edit-price').value); if(np) p.price = np; ui.overlay=null; ui.toast={text:(S.lang==='fr'?'Prix mis à jour : ':'Price updated: ')+fcfa(p.price)}; break; }
+  case 'edit-save': { const p=P(v); const np = num(document.getElementById('edit-price').value); if(np && np < p.price && S.likes[p.id]) notify('buyer', `${t('priceDrop')} : ${L(p.name)} ${fcfa(p.price)} → ${fcfa(np)}`); if(np) p.price = np; ui.overlay=null; ui.toast={text:(S.lang==='fr'?'Prix mis à jour : ':'Price updated: ')+fcfa(p.price)}; break; }
   case 'ls': { const d = ui.listing; captureListing(); if(el.dataset.k==='neg') d.neg = !(d.neg!==false); else d[el.dataset.k] = v; break; }
   case 'publish': { captureListing(); const d = ui.listing; const id = 'p'+(100+S.products.length); const sizes = (ui.input.lz||'M').split(',').map(x=>x.trim()).filter(Boolean);
     const title = ui.input.lt || 'Article';
@@ -1213,14 +1438,21 @@ function act(a, el){
     ui.listing=null; ui.input={}; advance(2); notify('admin', (S.lang==='fr'?'Article à vérifier : ':'Listing to review: ')+title); go('seller',{s:'listings'}); ui.toast={text:t('underReview')+' · '+t('reviewNote')}; break; }
   // rider
   case 'online': S.rider.online = !S.rider.online; break;
+  case 'vehicle': S.rider.vehicle = v; break;
+  case 'photo': ui.input.photo = v; break;
+  case 'fail-open': ui.overlay = {type:'fail', oid:v}; break;
+  case 'fail-go': { const o=O(v); const r = relaysIn(cityOf(o.zone), o.zone)[0]; advance(15); ui.overlay=null;
+    o.failed = true; o.mode = 'relay'; o.relay = r.id; o.relayFeeG = shopFee(); o.riderFee2 = cityFee(zoneKm(o.zone, r.zone)); o.riderFee += o.riderFee2; // second trip and shop fee paid by Grendi
+    o.events.push({s:'picked', t:S.clock}); startTrip(o,'toBuyer');
+    notify('buyer', `${t('rerouted')} ${r.name} (${L(r.addr)}).`, 'sms'); notify('admin', `${o.id} · ${t('failT')} → ${r.name}`); ui.toast = {text:`${t('rerouted')} ${r.name}`}; break; }
   case 'nodata': S.rider.noData = !S.rider.noData; break;
   case 'r-accept': { const o=O(v); advance(STEP_MIN.assigned); setOrder(o,'assigned'); o.rider = RIDER.name; startTrip(o,'toSeller'); openChat(o); go('rider',{s:'job', id:v}); notify('seller', S.lang==='fr'?`${RIDER.name} arrive pour ${o.id}. Demandez-lui son code.`:`${RIDER.name} is coming for ${o.id}. Ask for his code.`); notify('buyer', S.lang==='fr'?`Livreur trouvé pour ${o.id} : ${RIDER.name}.`:`Rider found for ${o.id}: ${RIDER.name}.`); break; }
-  case 'r-deliver': { const o=O(v); const c = document.getElementById('dl-code').value.trim(); if(c!==o.code){ ui.err=true; break; } deliver(o); break; }
+  case 'r-deliver': { const o=O(v); const c = document.getElementById('dl-code').value.trim(); if(c!==o.code){ ui.err=true; break; } if(ui.input.photo!==o.id){ ui.err='photo'; break; } deliver(o); break; }
   case 'sms-open': ui.overlay = {type:'sms', oid:v}; ui.input.smsCode=''; break;
-  case 'sms-go': { const o=O(v); const c = document.getElementById('sms-code').value.trim(); ui.overlay=null; if(c!==o.code){ ui.err=true; break; } deliver(o); ui.toast={text:'SMS → 8080 ✓', kind:'sms'}; break; }
+  case 'sms-go': { const o=O(v); const c = document.getElementById('sms-code').value.trim(); ui.overlay=null; if(c!==o.code){ ui.err=true; break; } if(ui.input.photo!==o.id){ ui.err='photo'; break; } deliver(o); ui.toast={text:'SMS → 8080 ✓', kind:'sms'}; break; }
   case 'refuse-open': ui.overlay = {type:'refuse', oid:v}; ui.refuseR='rNot'; break;
   case 'refuse-r': ui.refuseR = v; break;
-  case 'refuse-go': { const o=O(v); advance(12); setOrder(o,'refused'); ui.overlay=null; closeChat(o); S.rider.earnedToday += Math.round(o.riderFee/2); P(o.pid).status='live';
+  case 'refuse-go': { const o=O(v); advance(12); setOrder(o,'refused'); ui.overlay=null; closeChat(o); S.rider.earnedToday += Math.round(o.riderFee/2); (o.items||[{pid:o.pid}]).forEach(x=>{ const p=P(x.pid); if(!p.lot) p.status='live'; });
     notify('buyer', S.lang==='fr'?`Retour confirmé (${t(ui.refuseR)}). ${fcfa(o.price)} remboursés.`:`Return confirmed (${t(ui.refuseR)}). ${fcfa(o.price)} refunded.`,'sms'); notify('seller', S.lang==='fr'?`Article refusé : ${t(ui.refuseR)}. Le livreur vous le rapporte.`:`Item refused: ${t(ui.refuseR)}. The rider is bringing it back.`); notify('admin', `${o.id} · ${t('st_refused')}`); break; }
   // admin
   case 'app': { const x=S.apps.find(a=>a.id===v); x.status = el.dataset.k; ui.adminFlash = `${x.name} · ${t(x.status)}`; break; }
@@ -1239,18 +1471,21 @@ function captureListing(){
   if(g('l-price')) ui.input.lp = g('l-price').value;
   if(g('l-size')) ui.input.lz = g('l-size').value;
 }
-function placeOrder(pid){
-  const p = P(pid); const key = `${pid}|Aïcha`; const price = S.deals[key] || p.price; const pay = ui.input.pay || 'momo';
-  const mode = ui.input.mode || 'home'; const relay = mode==='relay' ? ui.input.relay : null;
-  const zone = mode==='relay' ? RELAYS[relay].zone : (ui.input.zone || S.bzone);
-  if(!S.sess.seller) S.login.seller.acct = p.sid;
+function placeOrder(){
+  const q = quote(); const pay = ui.input.pay || 'momo'; const p = P(q.items[0].pid);
+  const relay = q.mode==='relay' ? q.rel.id : null; const zone = relay ? q.rel.zone : q.z;
+  if(!S.sess.seller) S.login.seller.acct = q.sid;
   if(relay && !S.sess.relay) S.login.relay.acct = relay;
+  if(q.inter) S.rider.city = cityOf(q.sz);
   advance(2);
-  const dFee = mode==='relay' ? sfee(zone) : fee(zone); const riderFee = dFee;
-  const o = {id:'GR-'+(S.seq++), pid, sid:p.sid, buyer:BUYER.name, zone, landmark: mode==='relay' ? L(RELAYS[relay].addr) : (ui.input.landmark || ''), size: ui.input.size || p.sizes[0], price, fee:dFee, riderFee, relayFee: mode==='relay' ? shopFee(price) : 0, mode, relay, pay, status:'placed', events:[{s:'placed', t:S.clock}], pickup:code4(), code:code4(), shopCode:code4(), demo:true};
-  S.orders.push(o); if(!p.lot) p.status = 'sold';
+  const o = {id:'GR-'+(S.seq++), pid:p.id, sid:q.sid, items:q.items.map(x=>({pid:x.pid, size:x.size, price:x.price})), buyer:BUYER.name, zone,
+    landmark: relay ? L(RELAYS[relay].addr) : (ui.input.landmark || ''), size:q.items[0].size, price:q.price, fee:q.dFee, riderFee:q.dFee, urgent:q.urgent, urgentFee:q.urgentFee,
+    inter:q.inter, kg:q.kg, relayFee:q.sFee, protect:q.protect, commission:commissionOf(q.price), mode:q.mode, relay, pay, status:'placed', events:[{s:'placed', t:S.clock}],
+    pickup:code4(), code:code4(), shopCode:code4(), dropCode:code4(), demo:true};
+  S.orders.push(o); q.items.forEach(x=>{ const it=P(x.pid); if(!it.lot) it.status = 'sold'; });
+  S.basket = {sid:null, items:[]};
   ui.overlay = {type:'paid', oid:o.id}; ui.input = {};
-  notify('seller', (S.lang==='fr'?'Nouvelle commande ':'New order ')+`${o.id} · ${L(p.name)} · ${fcfa(price)}`);
+  notify('seller', (S.lang==='fr'?'Nouvelle commande ':'New order ')+`${o.id} · ${oName(o)} · ${fcfa(o.price)}`);
   if(relay) notify('relay', `${t('expectedParcel')} ${o.id} · ${o.buyer}`);
   notify('admin', `${o.id} · ${fcfa(tot(o))}`);
 }
@@ -1282,7 +1517,7 @@ function rMsg(oid, role, text){
 function complete(o, auto){
   if(o.status==='completed') return;
   setOrder(o,'completed'); o.autoReleased = !!auto;
-  notify('seller', (S.lang==='fr'?`${o.id} ${auto?'validée automatiquement (48 h)':'validée par l’acheteur'}. ${fcfa(o.price)} versés sur votre MoMo.`:`${o.id} ${auto?'auto-validated (48 h)':'validated by the buyer'}. ${fcfa(o.price)} paid to your MoMo.`), 'sms');
+  notify('seller', (S.lang==='fr'?`${o.id} ${auto?'validée automatiquement (48 h)':'validée par l’acheteur'}. ${fcfa(net(o))} versés sur votre MoMo (prix moins 5 %).`:`${o.id} ${auto?'auto-validated (48 h)':'validated by the buyer'}. ${fcfa(net(o))} paid to your MoMo (price minus 5%).`), 'sms');
   notify('admin', `${o.id} · ${t('st_completed')}`);
   if(auto) notify('buyer', t('autoReleased'));
 }
@@ -1317,10 +1552,7 @@ app.addEventListener('click', e=>{
 app.addEventListener('input', e=>{
   const el = e.target;
   if(el.id==='q'){ S.filt.q = el.value; save(); const pos = el.selectionStart; render(); const n=document.getElementById('q'); n.focus(); n.setSelectionRange(pos,pos); }
-  if(el.dataset.a==='set'){ S.settings[el.dataset.k] = el.dataset.k==='relayPct' ? (parseFloat(String(el.value).replace(',','.'))||0) : num(el.value); save(); const ex=document.querySelector('[data-relay-ex]'); if(ex) ex.textContent = rt('relayExample'); }
-  if(el.dataset.a==='fee'){ S.settings.fees[el.dataset.k] = num(el.value); save(); }
-  if(el.dataset.a==='sfee'){ S.settings.sfees[el.dataset.k] = num(el.value); save(); }
-  if(el.dataset.a==='fee'||el.dataset.a==='sfee'){ const g=document.querySelector(`[data-gain="${el.dataset.k}"]`); if(g) g.innerHTML = `<b>${fcfa(fee(el.dataset.k)-sfee(el.dataset.k))}</b>`; }
+  if(el.dataset.a==='set'){ S.settings[el.dataset.k] = num(el.value); save(); }
   if(el.id==='rev-text') ui.input.revText = el.value;
   if(el.id==='rep-text') ui.input.repText = el.value;
   if(el.id==='sms-code'){ ui.input.smsCode = el.value; const m = el.closest('.sheet').querySelector('.msg'); m.textContent = m.textContent.replace(/\s\d*$/,' ') + el.value; }
